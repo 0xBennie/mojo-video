@@ -43,3 +43,8 @@
 | [MOJO × Hyperliquid](https://github.com/0xBennie/mojo-video/releases/download/films-v1/partner-hyperliquid.mp4) | 1920×1080 | 0:07 |
 | [MOJO × CoinMarketCap](https://github.com/0xBennie/mojo-video/releases/download/films-v1/partner-coinmarketcap.mp4) | 1920×1080 | 0:07 |
 | [MOJO × Birdeye](https://github.com/0xBennie/mojo-video/releases/download/films-v1/partner-birdeye.mp4) | 1920×1080 | 0:07 |
+| [新手指引 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/onboarding.mp4) | 1920×1080 | 0:45 |
+| [地区 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/regions.mp4) | 1920×1080 | 0:16 |
+| [CPI监控套利策略 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/cpi.mp4) | 1920×1080 | 0:30 |
+| [binance entropy 套利策略 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/cross-exchange.mp4) | 1920×1080 | 0:54 |
+| [Entropy + 执行演示 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/entropy-execution.mp4) | 1920×1080 | 0:24 |

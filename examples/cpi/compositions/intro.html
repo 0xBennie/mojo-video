@@ -1,0 +1,61 @@
+<template>
+  <style>
+    @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+    @font-face { font-family: "MOJO CN"; src: url("assets/fonts/cn-w6.woff2"); font-weight: 600 900; }
+    @font-face { font-family: "SF Mono"; src: url("assets/fonts/SFMono.ttf"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; }
+    #intro-group {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    #intro-clock {
+      position: relative; width: 300px; height: 56px;
+      font-family: "SF Mono", monospace; font-size: 44px; font-variant-numeric: tabular-nums;
+      color: #8C8C87; letter-spacing: 2px; text-align: center;
+    }
+    #intro-clock span { position: absolute; left: 0; right: 0; top: 0; }
+    #intro-clock .go { color: #CDF546; }
+    #clk-58, #clk-59, #clk-00 { opacity: 0; }
+    #intro-title {
+      margin-top: 26px; display: flex; align-items: baseline; line-height: 1;
+    }
+    #intro-title .ch { display: inline-block; }
+    #intro-title .lat {
+      font-family: "Big Shoulders Display", sans-serif; font-weight: 900; font-size: 250px;
+      color: #CDF546; letter-spacing: 4px; margin-right: 8px;
+    }
+    #intro-title .cn { font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 196px; color: #F4F4F2; }
+    #intro-sub {
+      margin-top: 38px; font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 48px; color: #8C8C87;
+    }
+    #intro-sub .num { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 58px; color: #F4F4F2; }
+  </style>
+  <div data-hf-id="hf-ypfn" id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-1pj3" id="intro-group">
+      <div data-hf-id="hf-50r0" id="intro-clock">
+        <span data-hf-id="hf-gurh" id="clk-57">21:29:57</span>
+        <span data-hf-id="hf-402n" id="clk-58">21:29:58</span>
+        <span data-hf-id="hf-xo5x" id="clk-59">21:29:59</span>
+        <span data-hf-id="hf-x8ic" id="clk-00" class="go">21:30:00</span>
+      </div>
+      <div data-hf-id="hf-l5no" id="intro-title">
+        <span data-hf-id="hf-856v" class="ch lat">CPI</span><span data-hf-id="hf-vg8g" class="ch cn">事</span><span data-hf-id="hf-9cyf" class="ch cn">件</span><span data-hf-id="hf-cru5" class="ch cn">交</span><span data-hf-id="hf-w5p4" class="ch cn">易</span>
+      </div>
+      <div data-hf-id="hf-sgww" id="intro-sub">今晚<span data-hf-id="hf-0wn7" class="num">21:30</span>，交给<span data-hf-id="hf-qwxg" class="num">MOJO</span>盯盘</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Clock ticks once a second-ish and turns lime on 21:30:00
+    tl.set("#clk-57", { opacity: 0 }, 0.6).set("#clk-58", { opacity: 1 }, 0.6);
+    tl.set("#clk-58", { opacity: 0 }, 1.2).set("#clk-59", { opacity: 1 }, 1.2);
+    tl.set("#clk-59", { opacity: 0 }, 1.8).set("#clk-00", { opacity: 1 }, 1.8);
+    tl.fromTo("#clk-00", { scale: 1.12 }, { scale: 1, duration: 0.4, ease: "expo.out" }, 1.8);
+    // Title rises in, one character after another
+    tl.fromTo("#intro-title .ch", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out", stagger: 0.06 }, 0.15);
+    tl.fromTo("#intro-sub", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power4.out" }, 0.75);
+    // Hand over to the demo: the whole group keeps rising as it fades
+    tl.to("#intro-group", { y: -70, opacity: 0, duration: 0.5, ease: "power2.in" }, 2.8);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

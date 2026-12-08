@@ -1,0 +1,27 @@
+<template>
+  <style>
+    @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; color: #f4f4f2; font-family: "Big Shoulders Display", sans-serif; }
+    #sl-line {
+      position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%);
+      display: flex; justify-content: center; gap: 0.22em;
+      font-weight: 900; font-size: 190px; line-height: 1; letter-spacing: 0;
+    }
+    .sl-w { display: block; }
+    .sl-w.lime { color: #cdf546; }
+  </style>
+  <div data-hf-id="hf-ybix" id="root" data-composition-id="slogan" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-j0wn" id="sl-line"><span data-hf-id="hf-endl" class="sl-w " id="sl-w1">MOJO,</span><span data-hf-id="hf-fyp5" class="sl-w lime" id="sl-w2">WHERE</span><span data-hf-id="hf-gfvm" class="sl-w lime" id="sl-w3">YOU</span><span data-hf-id="hf-7egw" class="sl-w lime" id="sl-w4">ARE.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Word by word, a few frames of blur on the way in; the line itself never slides.
+    ["#sl-w1", "#sl-w2", "#sl-w3", "#sl-w4"].forEach((w, i) => {
+      tl.fromTo(w, { opacity: 0, y: 50, filter: "blur(12px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.05 + i * 0.16);
+    });
+    // Hold still, then the line goes before the ending's ground.
+    tl.to("#sl-line", { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, 2.74);
+    window.__timelines["slogan"] = tl;
+  </script>
+</template>

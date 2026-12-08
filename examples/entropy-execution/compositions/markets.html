@@ -1,0 +1,70 @@
+<template>
+<style>
+@font-face { font-family: 'Big Shoulders Display'; src: url('assets/fonts/BigShouldersDisplay.ttf') format('truetype'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+#root { position:absolute; inset:0; overflow:hidden; background:#f6f7f2; color:#121211; }
+.ground { position:absolute; inset:0; background:
+  radial-gradient(60% 75% at 0% 0%, rgba(205,245,70,.55) 0%, rgba(205,245,70,0) 70%),
+  radial-gradient(55% 70% at 100% 100%, rgba(205,245,70,.62) 0%, rgba(205,245,70,0) 72%),
+  radial-gradient(40% 55% at 0% 100%, rgba(205,245,70,.28) 0%, rgba(205,245,70,0) 70%),
+  radial-gradient(45% 50% at 100% 0%, rgba(232,236,226,.9) 0%, rgba(232,236,226,0) 70%),
+  #f6f7f2; }
+.title { position:absolute; left:0; top:150px; width:1920px; height:130px; display:flex; justify-content:center; gap:30px;
+  font-family:'Big Shoulders Display'; font-weight:800; font-size:120px; line-height:130px; text-transform:uppercase; }
+.title span { display:inline-block; }
+#grid { position:absolute; left:135px; top:340px; width:1650px; height:530px; }
+.tile { position:absolute; width:210px; height:250px; border-radius:28px; background:#ffffff; border:2px solid rgba(18,18,17,.10); }
+.tile .logo { position:absolute; left:24px; top:34px; width:162px; height:110px; display:flex; align-items:center; justify-content:center; }
+.tile .logo img { max-width:162px; max-height:96px; width:auto; height:auto; display:block; }
+.tile .logo .text { font-family:'Big Shoulders Display'; font-weight:800; font-size:64px; line-height:70px; }
+.tile .tk { position:absolute; left:0; bottom:28px; width:210px; text-align:center; font-family:'Big Shoulders Display'; font-weight:700; font-size:40px; line-height:44px; color:#3a3f30; }
+#t-anth .ring { position:absolute; inset:-2px; border-radius:28px; border:5px solid #121211; opacity:0; }
+</style>
+<div data-hf-id="hf-hszq" id="root" data-composition-id="markets" data-width="1920" data-height="1080" data-duration="4">
+  <div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div>
+  <div data-hf-id="hf-m90u" id="mk-title" class="clip title" data-start="0" data-duration="4" data-track-index="1">
+    <span data-hf-id="hf-grve" id="mk-w1">14</span><span data-hf-id="hf-4wp1" id="mk-w2">Entropy</span><span data-hf-id="hf-i1im" id="mk-w3">markets</span>
+  </div>
+  <div data-hf-id="hf-0xrw" id="grid" class="clip" data-start="0" data-duration="4" data-track-index="1" data-layout-allow-overflow="true">
+    
+    <div data-hf-id="hf-v8od" id="t-anth" class="tile" style="left:0px;top:0px"><div data-hf-id="hf-e319" class="logo"><img data-hf-id="hf-bh2v" src="assets/logos/anthropic.svg" alt="Anthropic"/></div><div data-hf-id="hf-flbk" class="tk">ANTH</div><div data-hf-id="hf-0qcu" class="ring"></div></div>
+    <div data-hf-id="hf-7cmg" id="t-sndk" class="tile" style="left:240px;top:0px"><div data-hf-id="hf-rugh" class="logo"><img data-hf-id="hf-ufth" src="assets/logos/sandisk.svg" alt="SanDisk"/></div><div data-hf-id="hf-b9xb" class="tk">SNDK</div></div>
+    <div data-hf-id="hf-lwf1" id="t-nvda" class="tile" style="left:480px;top:0px"><div data-hf-id="hf-t1dk" class="logo"><img data-hf-id="hf-fren" src="assets/logos/nvidia.svg" alt="NVIDIA"/></div><div data-hf-id="hf-er1s" class="tk">NVDA</div></div>
+    <div data-hf-id="hf-8ibm" id="t-oai"  class="tile" style="left:720px;top:0px"><div data-hf-id="hf-sn2j" class="logo"><img data-hf-id="hf-i0mb" src="assets/logos/openai.svg" alt="OpenAI"/></div><div data-hf-id="hf-qra6" class="tk">OAI</div></div>
+    <div data-hf-id="hf-fudx" id="t-dram" class="tile" style="left:960px;top:0px"><div data-hf-id="hf-qnje" class="logo"><div data-hf-id="hf-68a9" class="text">DRAM</div></div><div data-hf-id="hf-b5ql" class="tk">Memory ETF</div></div>
+    <div data-hf-id="hf-6o2r" id="t-nbis" class="tile" style="left:1200px;top:0px"><div data-hf-id="hf-q98d" class="logo"><img data-hf-id="hf-l5zz" src="assets/logos/nebius.svg" alt="Nebius"/></div><div data-hf-id="hf-zj9j" class="tk">NBIS</div></div>
+    <div data-hf-id="hf-gnjd" id="t-prl"  class="tile" style="left:1440px;top:0px"><div data-hf-id="hf-eeyv" class="logo"><img data-hf-id="hf-73ob" src="assets/logos/pearl.svg" alt="Pearl"/></div><div data-hf-id="hf-ytdv" class="tk">PRL</div></div>
+    <div data-hf-id="hf-nhxy" id="t-crcl" class="tile" style="left:0px;top:280px"><div data-hf-id="hf-rg5g" class="logo"><img data-hf-id="hf-8ao0" src="assets/logos/circle.png" alt="Circle"/></div><div data-hf-id="hf-q6bh" class="tk">CRCL</div></div>
+    <div data-hf-id="hf-rxjn" id="t-ewy"  class="tile" style="left:240px;top:280px"><div data-hf-id="hf-r1uf" class="logo"><img data-hf-id="hf-cdg9" src="assets/logos/ishares.svg" alt="iShares"/></div><div data-hf-id="hf-k5s6" class="tk">EWY</div></div>
+    <div data-hf-id="hf-ql9i" id="t-aapl" class="tile" style="left:480px;top:280px"><div data-hf-id="hf-vf7q" class="logo"><img data-hf-id="hf-ei6f" src="assets/logos/apple.svg" alt="Apple"/></div><div data-hf-id="hf-lam5" class="tk">AAPL</div></div>
+    <div data-hf-id="hf-beuy" id="t-tcnt" class="tile" style="left:720px;top:280px"><div data-hf-id="hf-v0wp" class="logo"><img data-hf-id="hf-zjsf" src="assets/logos/tencent.svg" alt="Tencent" style="max-width:none;width:220px;max-height:none;height:auto;clip-path:inset(0 29% 0 0);transform:translateX(32px)"/></div><div data-hf-id="hf-tc44" class="tk">TCNT</div></div>
+    <div data-hf-id="hf-7fcy" id="t-ionq" class="tile" style="left:960px;top:280px"><div data-hf-id="hf-oqmr" class="logo"><img data-hf-id="hf-nr67" src="assets/logos/ionq.svg" alt="IonQ"/></div><div data-hf-id="hf-orcu" class="tk">IONQ</div></div>
+    <div data-hf-id="hf-1e4t" id="t-gpro" class="tile" style="left:1200px;top:280px"><div data-hf-id="hf-p4xs" class="logo"><img data-hf-id="hf-oc65" src="assets/logos/gopro.svg" alt="GoPro"/></div><div data-hf-id="hf-zng3" class="tk">GPRO</div></div>
+    <div data-hf-id="hf-nnb2" id="t-xiao" class="tile" style="left:1440px;top:280px"><div data-hf-id="hf-ny0p" class="logo"><img data-hf-id="hf-kroz" src="assets/logos/xiaomi.svg" alt="Xiaomi"/></div><div data-hf-id="hf-g1d6" class="tk">XIAOMI</div></div>
+  </div>
+</div>
+<script>
+(function () {
+  const tl = gsap.timeline({ paused: true });
+  const tiles = ["#t-anth","#t-sndk","#t-nvda","#t-oai","#t-dram","#t-nbis","#t-prl","#t-crcl","#t-ewy","#t-aapl","#t-tcnt","#t-ionq","#t-gpro","#t-xiao"];
+  // Title words land first, then the 14 tiles rise in as a wave: fast in, long settle, no overshoot.
+  tl.fromTo(["#mk-w1","#mk-w2","#mk-w3"], { opacity: 0, y: 40, filter: "blur(10px)" },
+    { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", stagger: 0.07 }, 0);
+  tl.fromTo(tiles, { opacity: 0, y: 160, scale: 0.86, filter: "blur(8px)" },
+    { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out",
+      stagger: { each: 0.05, grid: [2, 7], from: "start", axis: null } }, 0.12);
+  // Anthropic is the one we trade: its tile lifts and takes a ring while the rest settle.
+  tl.fromTo("#t-anth", { scale: 1 }, { scale: 1.08, duration: 0.35, ease: "power3.out", immediateRender: false }, 1.75);
+  tl.fromTo("#t-anth .ring", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 1.75);
+  tl.fromTo(tiles.slice(1), { opacity: 1 }, { opacity: 0.45, duration: 0.4, ease: "power2.out", immediateRender: false }, 1.8);
+  // Then the camera dives into the Anthropic tile, accelerating into the cut to the laptop.
+  // ANTH centre in grid space is (105,125); grid sits at (135,340) on the stage.
+  tl.fromTo("#grid", { x: 0, y: 0, scale: 1, transformOrigin: "105px 125px" },
+    { x: 960 - 240, y: 540 - 465, scale: 3.2, duration: 0.85, ease: "power3.in", immediateRender: false }, 3.15);
+  tl.fromTo("#mk-title", { opacity: 1, y: 0 }, { opacity: 0, y: -120, duration: 0.4, ease: "power2.in", immediateRender: false }, 3.15);
+  tl.fromTo("#grid", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power2.in", immediateRender: false }, 3.72);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["markets"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,11 @@
+{
+  "name": "mojo-stablecoin-subscriptions",
+  "private": true,
+  "scripts": {
+    "preview": "hyperframes preview",
+    "render": "hyperframes render . --fps 30 --quality standard -o renders/stablecoin.mp4"
+  },
+  "devDependencies": {
+    "hyperframes": "0.9.23"
+  }
+}

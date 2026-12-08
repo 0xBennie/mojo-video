@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, height=1080">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+      :root {
+        --ground: #121211;
+        --ink: #f4f4f2;
+        --lime: #cdf546;
+        --font-display: "Big Shoulders Display", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { width: 100%; height: 100%; position: relative; font-family: var(--font-display); }
+      /* MOJO stage: near-black ground, corner falloff, blue light from below, grain */
+      #ground {
+        position: absolute; inset: 0;
+        background:
+          radial-gradient(75% 45% at 50% 118%, rgba(26, 73, 248, 0.55) 0%, rgba(26, 73, 248, 0) 70%),
+          radial-gradient(120% 95% at 50% 40%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.55) 100%),
+          linear-gradient(180deg, #161615 0%, #121211 60%);
+      }
+      #ground-grain { position: absolute; inset: 0; opacity: 0.08; mix-blend-mode: screen; }
+      #ending { position: absolute; inset: 0; width: 1920px; height: 1080px; z-index: 5; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-199x" id="root" data-composition-id="main" data-start="0" data-duration="16.1" data-width="1920" data-height="1080">
+      <div data-hf-id="hf-7hg0" id="ground">
+        <svg data-hf-id="hf-i2vn" id="ground-grain" width="1920" height="1080">
+          <filter data-hf-id="hf-mntt" id="grain"><feturbulence data-hf-id="hf-89ru" type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" /><fecolormatrix data-hf-id="hf-skw8" type="saturate" values="0" /></filter>
+          <rect data-hf-id="hf-88u1" width="1920" height="1080" filter="url(#grain)" />
+        </svg>
+      </div>
+      <div data-hf-id="hf-d9yx" id="stage" data-composition-id="stage" data-composition-src="compositions/regions.html" data-start="0" data-duration="9.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-t1id" id="slogan" data-composition-id="slogan" data-composition-src="compositions/outro.html" data-start="9.6" data-duration="3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <video data-hf-id="hf-kzxn" id="ending" class="clip" src="assets/endings/dark-eyes-ending.mp4" data-start="12.6" data-duration="3.5" data-track-index="3" data-has-audio="true" playsinline></video>
+      
+      <audio data-hf-id="hf-8jnp" id="music" src="assets/HeyGen music 3b7decf3.mp3" data-start="0" data-duration="15.6" data-media-start="6.25" data-track-index="6" data-volume="0.75" data-fade-out="1.5"></audio>
+      
+      <audio data-hf-id="hf-dbxi" id="sfx-tap-get" src="assets/sfx/click.wav" data-start="2.33" data-duration="0.11" data-track-index="4" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-ns1l" id="sfx-tap-open" src="assets/sfx/click.wav" data-start="3.98" data-duration="0.11" data-track-index="5" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-ao89" id="sfx-tap-continue" src="assets/sfx/click.wav" data-start="5.18" data-duration="0.11" data-track-index="4" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-ue8g" id="sfx-tap-send" src="assets/sfx/click.wav" data-start="6.58" data-duration="0.11" data-track-index="5" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-e5a3" id="sfx-chart" src="assets/sfx/pop.wav" data-start="7.42" data-duration="0.22" data-track-index="4" data-volume="0.8"></audio>
+      
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<template><style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900}
+@font-face{font-family:'SF Pro Text';src:url('assets/fonts/SFPro.woff2') format('woff2');font-weight:100 900}
+@font-face{font-family:'SF Pro Display';src:url('assets/fonts/SFPro.woff2') format('woff2');font-weight:100 900}
+@font-face{font-family:'SF Mono';src:url('assets/fonts/SFMono.ttf') format('truetype')}
+*{box-sizing:border-box}#root{position:absolute;inset:0;font-family:'Big Shoulders Display',sans-serif;color:#121211;overflow:hidden}
+.title{z-index:5;position:absolute;left:192px;right:192px;top:46px;height:82px;margin:0;font:650 64px/1.15 'Big Shoulders Display',sans-serif;letter-spacing:-.6px;text-align:center}
+.note{z-index:5;position:absolute;left:192px;right:192px;top:941px;margin:0;text-align:center;font:550 46px/1.15 'Big Shoulders Display',sans-serif;color:#24251d}
+.window{position:absolute;left:96px;top:162px;width:1728px;height:742px;border-radius:22px;background:#101010;overflow:hidden;box-shadow:0 14px 36px #1d241928}
+.camera{position:absolute;left:0;top:0;width:1920px;height:980px;transform-origin:0 0}
+.source{position:absolute;left:0;top:0;width:1920px!important;height:980px!important;object-fit:fill;z-index:1}
+.patch{position:absolute;z-index:3;overflow:hidden;background:#101010;color:#eee;font:400 13px/19px 'SF Pro Text',sans-serif;letter-spacing:0;padding:2px 0}
+.privacy{position:absolute;z-index:3;background:#101010}
+.wipe{position:absolute;inset:0;background:#f6f7f2;z-index:20;transform-origin:0 50%}
+</style><div data-hf-id="hf-gwfo" id="root" data-composition-id="end" data-width="1920" data-height="1080"><div data-hf-id="hf-it6p" data-brand-mark="MOJO" style="position:absolute;inset:0"><video data-hf-id="hf-vlmn" id="end-source" data-brand-mark="MOJO" class="clip" data-start="0" data-duration="3.5" data-media-start="0" src="assets/brand/mojo-outro.mp4" muted playsinline style="position:absolute;width:1920px;height:1080px;object-fit:fill"></video></div></div><script>
+const tl=gsap.timeline({paused:true});
+function curve(target,keys,vars){tl.set(target,vars(keys[0][1]),keys[0][0]);for(let i=1;i<keys.length;i++){const[t,v]=keys[i],[t0,v0]=keys[i-1];tl.fromTo(target,vars(v0),{...vars(v),duration:t-t0,ease:'none',immediateRender:false},t0);}}
+function phraseIn(el,at){curve(el,[[at,.25],[at+1/60,.5],[at+2/60,.75],[at+3/60,.9],[at+6/60,1]],v=>({opacity:v}));curve(el,[[at,24],[at+1/60,24*.58],[at+3/60,24*.21],[at+6/60,0]],v=>({y:v}));}
+function pose(cx,cy,s){return{x:864-cx*s,y:371-cy*s,scale:s};}
+function cam(sel,keys){gsap.set(sel,{...pose(...keys[0].slice(1)),transformOrigin:'0 0'});for(let i=1;i<keys.length;i++){const[a,cx,cy,s]=keys[i],b=keys[i-1];tl.fromTo(sel,pose(...b.slice(1)),{...pose(cx,cy,s),duration:a-b[0],ease:'power3.inOut',immediateRender:false},b[0]);}}
+tl.set({},{},3.5);window.__timelines=window.__timelines||{};window.__timelines["end"]=tl;</script></template>

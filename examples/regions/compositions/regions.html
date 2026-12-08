@@ -1,0 +1,81 @@
+<template>
+  <style>
+    @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; color: #f4f4f2; font-family: "Big Shoulders Display", sans-serif; }
+    #st-copy { position: absolute; left: 150px; top: 300px; width: 1000px; }
+    #st-head { font-weight: 800; font-size: 104px; line-height: 1; letter-spacing: 0.01em; white-space: nowrap; transform-origin: left bottom; }
+    #st-names { position: relative; height: 270px; margin-top: 18px; }
+    .st-name {
+      position: absolute; left: 0; top: 0; white-space: nowrap; color: #cdf546;
+      font-weight: 900; font-size: 240px; line-height: 270px; letter-spacing: -0.005em;
+    }
+    #st-n1 { font-size: 172px; }
+    #st-n5 { font-size: 200px; }
+    #st-n8 { font-size: 204px; }
+    #st-n9 { font-size: 208px; }
+    #st-phone-wrap { position: absolute; left: 1300px; top: 90px; width: 440px; height: 900px; transform-origin: 50% 38%; }
+    #st-phone {
+      position: absolute; inset: 0; border-radius: 68px; overflow: hidden;
+      box-shadow: 0 50px 140px rgba(0, 0, 0, 0.7);
+    }
+    #st-video { position: absolute; left: -1080px; top: -90px; width: 1920px; height: 1080px; }
+  </style>
+  <div data-hf-id="hf-h0mv" id="root" data-composition-id="stage" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-5hs4" id="st-phone-wrap">
+      <div data-hf-id="hf-v4nb" id="st-phone">
+        <video data-hf-id="hf-6szb" id="st-video" class="clip" src="assets/0b341611-062d-46bc-8925-afd21f792fd4.mp4"
+               data-start="1.2" data-duration="7.75" data-media-start="0.5" data-track-index="1"
+               data-layout-allow-overflow muted playsinline></video>
+      </div>
+    </div>
+    <div data-hf-id="hf-3ub6" id="st-copy">
+      <div data-hf-id="hf-r6en" id="st-head"><span data-hf-id="hf-q1v7" class="st-ch" id="st-ch0">N</span><span data-hf-id="hf-kk9v" class="st-ch" id="st-ch1">O</span><span data-hf-id="hf-i5v2" class="st-ch" id="st-ch2">W</span><span data-hf-id="hf-k1ok" class="st-ch" id="st-ch3">&nbsp;</span><span data-hf-id="hf-jah8" class="st-ch" id="st-ch4">O</span><span data-hf-id="hf-9qws" class="st-ch" id="st-ch5">N</span><span data-hf-id="hf-xfc9" class="st-ch" id="st-ch6">&nbsp;</span><span data-hf-id="hf-lopo" class="st-ch" id="st-ch7">T</span><span data-hf-id="hf-zanx" class="st-ch" id="st-ch8">H</span><span data-hf-id="hf-uirt" class="st-ch" id="st-ch9">E</span><span data-hf-id="hf-iqoa" class="st-ch" id="st-ch10">&nbsp;</span><span data-hf-id="hf-25zi" class="st-ch" id="st-ch11">A</span><span data-hf-id="hf-2bwg" class="st-ch" id="st-ch12">P</span><span data-hf-id="hf-ju23" class="st-ch" id="st-ch13">P</span><span data-hf-id="hf-64oe" class="st-ch" id="st-ch14">&nbsp;</span><span data-hf-id="hf-yfj8" class="st-ch" id="st-ch15">S</span><span data-hf-id="hf-334w" class="st-ch" id="st-ch16">T</span><span data-hf-id="hf-cyk6" class="st-ch" id="st-ch17">O</span><span data-hf-id="hf-jwvk" class="st-ch" id="st-ch18">R</span><span data-hf-id="hf-eibm" class="st-ch" id="st-ch19">E</span><span data-hf-id="hf-uvm7" class="st-ch" id="st-ch20">&nbsp;</span><span data-hf-id="hf-v3lh" class="st-ch" id="st-ch21">I</span><span data-hf-id="hf-n595" class="st-ch" id="st-ch22">N</span></div>
+      <div data-hf-id="hf-bd2z" id="st-names" data-layout-allow-overlap>
+        <span data-hf-id="hf-6j61" class="st-name" id="st-n1">UNITED KINGDOM</span>
+        <span data-hf-id="hf-txhj" class="st-name" id="st-n2">IRELAND</span>
+        <span data-hf-id="hf-73zy" class="st-name" id="st-n3">GERMANY</span>
+        <span data-hf-id="hf-1ad9" class="st-name" id="st-n4">FRANCE</span>
+        <span data-hf-id="hf-wdgl" class="st-name" id="st-n5">NETHERLANDS</span>
+        <span data-hf-id="hf-3ayz" class="st-name" id="st-n6">ITALY</span>
+        <span data-hf-id="hf-y38q" class="st-name" id="st-n7">SPAIN</span>
+        <span data-hf-id="hf-jjs7" class="st-name" id="st-n8">SWITZERLAND</span>
+        <span data-hf-id="hf-zk23" class="st-name" id="st-n9">8 COUNTRIES.</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Typed headline: the whole line is laid out first, letters only switch on (no drift).
+    // First letter is already there on frame 0.
+    const chars = gsap.utils.toArray("#st-head .st-ch");
+    chars.forEach((c, i) => {
+      tl.fromTo(c, { opacity: i === 0 ? 1 : 0 }, { opacity: 1, duration: 0.01 }, i * 0.036);
+    });
+
+    // Country names, synced to the store region the footage shows (GB, IE, DE, FR ...).
+    // Each enters fast and settles slow; the old one only accelerates out.
+    const starts = [1.0, 1.63, 2.45, 3.3, 4.15, 4.95, 5.8, 6.65, 7.95];
+    starts.forEach((s, i) => {
+      const n = "#st-n" + (i + 1);
+      tl.fromTo(n, { yPercent: 45, opacity: 0, filter: "blur(10px)" },
+        { yPercent: 0, opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "expo.out" }, s);
+      if (i < starts.length - 1) {
+        tl.fromTo(n, { yPercent: 0, opacity: 1, filter: "blur(0px)" },
+          { yPercent: -35, opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, starts[i + 1] - 0.12);
+      }
+    });
+
+    // Phone rises in as the store page appears; stays put as a mid shot.
+    tl.fromTo("#st-phone-wrap", { y: 240, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 1.2);
+    // One slow push-in, only on the result: the BTC chart drawing itself.
+    tl.fromTo("#st-phone-wrap", { scale: 1 }, { scale: 1.28, duration: 1.3, ease: "power3.inOut", immediateRender: false }, 7.3);
+    // Phone leaves before the footage fades; it keeps accelerating out of frame.
+    tl.to("#st-phone-wrap", { y: -1100, duration: 0.55, ease: "power3.in" }, 8.65);
+
+    // Hand-off to the line: headline and claim leave upward together.
+    tl.to("#st-copy", { y: -60, opacity: 0, filter: "blur(10px)", duration: 0.28, ease: "power2.in" }, 9.3);
+
+    window.__timelines["stage"] = tl;
+  </script>
+</template>

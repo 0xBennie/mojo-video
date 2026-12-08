@@ -1,0 +1,25 @@
+<template>
+<style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block}
+*{box-sizing:border-box} #root{position:absolute;inset:0;overflow:hidden;color:#F4F4F2;font-family:'Big Shoulders Display',sans-serif;background:#121211}
+.ground{position:absolute;inset:0;background:radial-gradient(75% 45% at 50% 118%,rgba(26,73,248,.4) 0%,rgba(26,73,248,0) 70%),radial-gradient(120% 95% at 50% 40%,transparent 50%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,#161615 0%,#121211 60%)}
+.stage{position:absolute;inset:0;transform-origin:960px 540px}
+.copy{position:absolute;left:192px;top:328px;width:650px;font-size:110px;font-weight:800;line-height:1.025;letter-spacing:-1.8px;text-transform:uppercase;z-index:5}
+.copy .row{display:block;overflow:hidden;padding-bottom:5px}.copy .ink{display:block}.copy .accent{color:#CDF546}
+.viewport{position:absolute;left:884px;top:150px;width:916px;height:780px;overflow:hidden;border-radius:34px;border:1px solid #30302c;background:#121212;z-index:3;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.camera{position:absolute;left:0;top:0;width:1320px;height:2868px;transform-origin:0 0}
+.camera video,.camera img{position:absolute;left:0;top:0;width:1320px;height:2868px;object-fit:contain}
+.subline{position:absolute;left:194px;top:760px;width:665px;font-size:46px;line-height:1.15;font-weight:600;color:#c2c2ba;z-index:5}
+.copy{font-size:134px;width:740px;top:355px}.viewport{left:1010px;width:710px}.subline{top:720px;font-size:58px;color:#CDF546}</style>
+<div data-hf-id="hf-32ii" id="root" data-composition-id="endcard" data-width="1920" data-height="1080"><div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div><div data-hf-id="hf-8q7c" id="endcard-stage" class="stage"><div data-hf-id="hf-4gbc" id="endcard-copy" class="copy"><span data-hf-id="hf-yofr" class="row"><span data-hf-id="hf-le8a" class="ink accent" data-var-text="end-a">GET STARTED</span></span><span data-hf-id="hf-dquv" class="row"><span data-hf-id="hf-wa35" class="ink" data-var-text="end-b">WITH MOJO</span></span></div><div data-hf-id="hf-2ir6" id="endcard-feature" class="subline" data-var-text="end-feature">Guided Onboarding</div><div data-hf-id="hf-u8vt" id="endcard-viewport" class="viewport" data-layout-allow-overflow="true"><div data-hf-id="hf-zg75" id="endcard-brand-camera" class="camera" data-layout-allow-overflow="true"><img data-hf-id="hf-lp8k" id="endcard-brand-video" src="assets/mojo-welcome-still.png" alt="MOJO welcome screen"></div></div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+const clock={t:0};tl.to(clock,{t:4,duration:4,ease:'none'},0);
+tl.set('#endcard-brand-camera',{x:-40,y:-455,scale:.61},0);
+tl.fromTo('#endcard-stage',{x:160},{x:0,duration:.8,ease:'power3.out'},0);
+tl.fromTo('#endcard-copy .ink',{y:135},{y:0,duration:.7,stagger:.1,ease:'power3.out'},.1);
+tl.fromTo('#endcard-feature',{opacity:0,y:24},{opacity:1,y:0,duration:.45,ease:'power2.out'},.95);
+tl.to('#endcard-brand-camera',{x:-68,y:-440,scale:.65,duration:.85,ease:'power2.inOut'},.8);
+window.__timelines=window.__timelines||{};window.__timelines["endcard"]=tl;
+</script>
+</template>

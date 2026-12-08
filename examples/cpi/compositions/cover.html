@@ -1,0 +1,54 @@
+<template>
+  <style>
+    @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+    @font-face { font-family: "MOJO CN"; src: url("assets/fonts/cn-w6.woff2"); font-weight: 600 900; }
+    @font-face { font-family: "SF Mono"; src: url("assets/fonts/SFMono.ttf"); font-weight: 100 900; }
+    #root {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(75% 45% at 50% 118%, rgba(26,73,248,.55) 0%, rgba(26,73,248,0) 70%),
+        radial-gradient(120% 95% at 50% 40%, rgba(0,0,0,0) 50%, rgba(0,0,0,.55) 100%),
+        linear-gradient(180deg, #161615 0%, #121211 60%);
+    }
+    #cover-logo { position: absolute; left: 200px; top: 150px; width: 168px; height: auto; }
+    #cover-text { position: absolute; left: 200px; top: 330px; width: 1040px; white-space: nowrap; }
+    #cover-tag {
+      font-family: "SF Mono", monospace; font-size: 30px; letter-spacing: 6px; color: #8C8C87;
+    }
+    #cover-title { margin-top: 26px; display: flex; align-items: baseline; line-height: 1; }
+    #cover-title .lat {
+      font-family: "Big Shoulders Display", sans-serif; font-weight: 900; font-size: 220px;
+      color: #CDF546; letter-spacing: 4px; margin-right: 10px;
+    }
+    #cover-title .cn { font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 168px; color: #F4F4F2; }
+    #cover-sub {
+      margin-top: 44px; font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 54px; color: #F4F4F2;
+    }
+    #cover-rules {
+      margin-top: 26px; font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 38px; color: #8C8C87;
+    }
+    #cover-rules .num { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 46px; color: #CDF546; }
+    #cover-panel {
+      position: absolute; left: 1270px; top: 110px; width: 440px; height: 860px;
+      border-radius: 28px; overflow: hidden;
+      border: 2px solid rgba(255,255,255,.10);
+      box-shadow: 0 40px 120px rgba(0,0,0,.55);
+    }
+    #cover-panel img { display: block; width: 440px; height: auto; }
+  </style>
+  <div data-hf-id="hf-cr5m" id="root" data-composition-id="cover" data-width="1920" data-height="1080">
+    <img data-hf-id="hf-qk2h" id="cover-logo" src="assets/brand/logo-green.svg" alt="MOJO">
+    <div data-hf-id="hf-r6x2" id="cover-text">
+      <div data-hf-id="hf-9y6g" id="cover-tag">USE CASE</div>
+      <div data-hf-id="hf-u9ov" id="cover-title"><span data-hf-id="hf-avje" class="lat">CPI</span><span data-hf-id="hf-xkme" class="cn">事件交易</span></div>
+      <div data-hf-id="hf-5uon" id="cover-sub">一句话设定，Agent 按规则自动执行</div>
+      <div data-hf-id="hf-8142" id="cover-rules">今晚<span data-hf-id="hf-0wn7" class="num">21:30</span> · 高于预期做空 · 低于预期做多</div>
+    </div>
+    <div data-hf-id="hf-1afv" id="cover-panel"><img data-hf-id="hf-l3xt" src="assets/cover/agent-panel.png" alt="Agent 面板"></div>
+  </div>
+  <script>
+    // Cover is a still: it holds for its 2 frames
+    const tl = gsap.timeline({ paused: true });
+    window.__timelines["cover"] = tl;
+  </script>
+</template>

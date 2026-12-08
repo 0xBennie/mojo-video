@@ -1,0 +1,21 @@
+<template><style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900}
+@font-face{font-family:'SF Pro Text';src:url('assets/fonts/SFPro.woff2') format('woff2');font-weight:100 900}
+@font-face{font-family:'SF Pro Display';src:url('assets/fonts/SFPro.woff2') format('woff2');font-weight:100 900}
+@font-face{font-family:'SF Mono';src:url('assets/fonts/SFMono.ttf') format('truetype')}
+*{box-sizing:border-box}#root{position:absolute;inset:0;font-family:'Big Shoulders Display',sans-serif;color:#121211;overflow:hidden}
+.title{z-index:5;position:absolute;left:192px;right:192px;top:46px;height:82px;margin:0;font:650 64px/1.15 'Big Shoulders Display',sans-serif;letter-spacing:-.6px;text-align:center}
+.note{z-index:5;position:absolute;left:192px;right:192px;top:941px;margin:0;text-align:center;font:550 46px/1.15 'Big Shoulders Display',sans-serif;color:#24251d}
+.window{position:absolute;left:96px;top:162px;width:1728px;height:742px;border-radius:22px;background:#101010;overflow:hidden;box-shadow:0 14px 36px #1d241928}
+.camera{position:absolute;left:0;top:0;width:1920px;height:980px;transform-origin:0 0}
+.source{position:absolute;left:0;top:0;width:1920px!important;height:980px!important;object-fit:fill;z-index:1}
+.patch{position:absolute;z-index:3;overflow:hidden;background:#101010;color:#eee;font:400 13px/19px 'SF Pro Text',sans-serif;letter-spacing:0;padding:2px 0}
+.privacy{position:absolute;z-index:3;background:#101010}
+.wipe{position:absolute;inset:0;background:#f6f7f2;z-index:20;transform-origin:0 50%}
+.market-line{position:absolute;left:260px;right:260px;font:600 82px/1.1 'Big Shoulders Display'}#market-main{top:285px}#market-main strong{background:#cdf546;padding:0 18px;font-weight:700}#market-detail{top:425px;font:500 52px/1.3 'SF Pro Display',sans-serif}#market-recorded{top:620px;font:550 56px/1.2 'Big Shoulders Display'}#market-market{top:720px;font:500 48px/1.2 'SF Pro Text',sans-serif}</style><div data-hf-id="hf-e4qr" id="root" data-composition-id="market" data-width="1920" data-height="1080"><h1 data-hf-id="hf-uzxv" id="market-title" class="title">Choose the correct Hyperliquid market</h1><div data-hf-id="hf-z5hy" id="market-main" class="market-line"><strong data-hf-id="hf-2czv">Entropy</strong> runs on Hyperliquid</div><div data-hf-id="hf-tkj9" id="market-detail" class="market-line">Entropy market: io:ANTH</div><div data-hf-id="hf-vnoh" id="market-recorded" class="market-line">THIS RECORDING</div><div data-hf-id="hf-vutt" id="market-market" class="market-line">TradeXYZ · xyz:ANT on Hyperliquid</div></div><script>
+const tl=gsap.timeline({paused:true});
+function curve(target,keys,vars){tl.set(target,vars(keys[0][1]),keys[0][0]);for(let i=1;i<keys.length;i++){const[t,v]=keys[i],[t0,v0]=keys[i-1];tl.fromTo(target,vars(v0),{...vars(v),duration:t-t0,ease:'none',immediateRender:false},t0);}}
+function phraseIn(el,at){curve(el,[[at,.25],[at+1/60,.5],[at+2/60,.75],[at+3/60,.9],[at+6/60,1]],v=>({opacity:v}));curve(el,[[at,24],[at+1/60,24*.58],[at+3/60,24*.21],[at+6/60,0]],v=>({y:v}));}
+function pose(cx,cy,s){return{x:864-cx*s,y:371-cy*s,scale:s};}
+function cam(sel,keys){gsap.set(sel,{...pose(...keys[0].slice(1)),transformOrigin:'0 0'});for(let i=1;i<keys.length;i++){const[a,cx,cy,s]=keys[i],b=keys[i-1];tl.fromTo(sel,pose(...b.slice(1)),{...pose(cx,cy,s),duration:a-b[0],ease:'power3.inOut',immediateRender:false},b[0]);}}
+phraseIn("#market-title",0);gsap.set(["#market-main","#market-detail","#market-recorded","#market-market"],{opacity:0});phraseIn("#market-main",.15);phraseIn("#market-detail",.8);phraseIn("#market-recorded",2);phraseIn("#market-market",2.5);tl.to(["#market-main","#market-detail","#market-recorded","#market-market"],{x:-120,opacity:0,duration:.22,ease:"power3.in"},4.08);tl.set({},{},4.3);window.__timelines=window.__timelines||{};window.__timelines["market"]=tl;</script></template>

@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block}
+*{box-sizing:border-box} #root{position:absolute;inset:0;overflow:hidden;color:#F4F4F2;font-family:'Big Shoulders Display',sans-serif;background:#121211}
+.ground{position:absolute;inset:0;background:radial-gradient(75% 45% at 50% 118%,rgba(26,73,248,.4) 0%,rgba(26,73,248,0) 70%),radial-gradient(120% 95% at 50% 40%,transparent 50%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,#161615 0%,#121211 60%)}
+.stage{position:absolute;inset:0;transform-origin:960px 540px}
+.copy{position:absolute;left:192px;top:328px;width:650px;font-size:110px;font-weight:800;line-height:1.025;letter-spacing:-1.8px;text-transform:uppercase;z-index:5}
+.copy .row{display:block;overflow:hidden;padding-bottom:5px}.copy .ink{display:block}.copy .accent{color:#CDF546}
+.viewport{position:absolute;left:884px;top:150px;width:916px;height:780px;overflow:hidden;border-radius:34px;border:1px solid #30302c;background:#121212;z-index:3;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.camera{position:absolute;left:0;top:0;width:1320px;height:2868px;transform-origin:0 0}
+.camera video{position:absolute;left:0;top:0;width:1320px;height:2868px;object-fit:contain}
+.subline{position:absolute;left:194px;top:760px;width:665px;font-size:46px;line-height:1.15;font-weight:600;color:#c2c2ba;z-index:5}
+</style>
+<div data-hf-id="hf-efwt" id="root" data-composition-id="prompt" data-width="1920" data-height="1080"><div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div><div data-hf-id="hf-sttf" id="prompt-stage" class="stage"><div data-hf-id="hf-lkoj" id="prompt-copy" class="copy"><span data-hf-id="hf-yofr" class="row"><span data-hf-id="hf-xxor" id="prompt-line-0" class="ink accent" data-var-text="prompt-line-0">YOUR FIRST</span></span><span data-hf-id="hf-dquv" class="row"><span data-hf-id="hf-lcj6" id="prompt-line-1" class="ink" data-var-text="prompt-line-1">PROMPT,</span></span><span data-hf-id="hf-dcju" class="row"><span data-hf-id="hf-7gds" id="prompt-line-2" class="ink" data-var-text="prompt-line-2">READY TO SEND</span></span></div><div data-hf-id="hf-592e" id="prompt-viewport" class="viewport" data-layout-allow-overflow="true"><div data-hf-id="hf-xxoy" id="prompt-prepared-camera" class="camera" data-layout-allow-overflow="true"><video data-hf-id="hf-p30k" id="prompt-prepared-video" class="clip" data-start="0" data-duration="1.686" data-media-start="42.0" data-playback-rate="0.7" data-track-index="1" src="assets/ScreenRecording_11-09-2026 19-24-54_1.MP4" muted playsinline preload="auto"></video><video data-hf-id="hf-fw67" id="prompt-sent-video" class="clip" data-start="1.686" data-duration="5.314" data-media-start="44.55" data-playback-rate="0.7" data-track-index="2" src="assets/ScreenRecording_11-09-2026 19-24-54_1.MP4" muted playsinline preload="auto"></video></div></div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+const clock={t:0};tl.to(clock,{t:7,duration:7,ease:'none'},0);
+tl.set('#prompt-prepared-camera',{x:8,y:-1270,scale:0.69},0);
+tl.fromTo('#prompt-stage',{x:160},{x:0,duration:.8,ease:'power3.out'},0);
+tl.to('#prompt-stage',{x:-160,duration:.65,ease:'power3.in'},7-.65);
+tl.fromTo('#prompt-copy .ink',{y:130},{y:0,duration:.65,stagger:.1,ease:'power3.out'},.12);
+tl.to('#prompt-prepared-camera',{y:-1360,scale:0.69,duration:0.48,ease:'power2.inOut'},1.2);
+tl.set('#prompt-prepared-camera',{y:-610},1.686);
+tl.to('#prompt-prepared-camera',{y:-650,scale:0.69,duration:1.4,ease:'power2.out'},1.69);
+tl.to('#prompt-prepared-camera',{x:-38,y:-720,scale:.75,duration:.8,ease:'power2.inOut'},4.45);
+window.__timelines=window.__timelines||{};window.__timelines["prompt"]=tl;
+</script>
+</template>

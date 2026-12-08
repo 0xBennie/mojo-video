@@ -1,0 +1,36 @@
+<template>
+  <style>
+    @font-face { font-family: "Big Shoulders Display"; src: url("assets/fonts/BigShouldersDisplay.ttf"); font-weight: 100 900; }
+    @font-face { font-family: "MOJO CN"; src: url("assets/fonts/cn-w6.woff2"); font-weight: 600 900; }
+    #root { position: absolute; inset: 0; }
+    #outro-group {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    #outro-title { display: flex; align-items: baseline; line-height: 1; }
+    #outro-title .lat {
+      font-family: "Big Shoulders Display", sans-serif; font-weight: 900; font-size: 210px;
+      color: #CDF546; letter-spacing: 4px; margin-right: 8px;
+    }
+    #outro-title .cn { font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 164px; color: #F4F4F2; }
+    #outro-sub { margin-top: 40px; font-family: "MOJO CN", sans-serif; font-weight: 600; font-size: 50px; color: #8C8C87; }
+    #outro-sub .num { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 60px; color: #F4F4F2; }
+    /* Flat ground so the logo ending starts on the same colour */
+    #outro-flat { position: absolute; inset: 0; background: #121211; opacity: 0; }
+  </style>
+  <div data-hf-id="hf-x7nm" id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-0wvo" id="outro-group">
+      <div data-hf-id="hf-f0vv" id="outro-title"><span data-hf-id="hf-avje" class="lat">CPI</span><span data-hf-id="hf-xkme" class="cn">事件交易</span></div>
+      <div data-hf-id="hf-425k" id="outro-sub">一句话设定，<span data-hf-id="hf-qwxg" class="num">MOJO</span>按规则执行</div>
+    </div>
+    <div data-hf-id="hf-kuv2" id="outro-flat"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#outro-title", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 0.1);
+    tl.fromTo("#outro-sub", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power4.out" }, 0.45);
+    tl.to("#outro-group", { y: -40, opacity: 0, duration: 0.4, ease: "power2.in" }, 2.4);
+    tl.fromTo("#outro-flat", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.inOut" }, 2.65);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

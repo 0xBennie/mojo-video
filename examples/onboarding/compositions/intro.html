@@ -1,0 +1,30 @@
+<template>
+<style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block}
+*{box-sizing:border-box} #root{position:absolute;inset:0;overflow:hidden;color:#F4F4F2;font-family:'Big Shoulders Display',sans-serif;background:#121211}
+.ground{position:absolute;inset:0;background:radial-gradient(75% 45% at 50% 118%,rgba(26,73,248,.4) 0%,rgba(26,73,248,0) 70%),radial-gradient(120% 95% at 50% 40%,transparent 50%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,#161615 0%,#121211 60%)}
+.stage{position:absolute;inset:0;transform-origin:960px 540px}
+.copy{position:absolute;left:192px;top:328px;width:650px;font-size:110px;font-weight:800;line-height:1.025;letter-spacing:-1.8px;text-transform:uppercase;z-index:5}
+.copy .row{display:block;overflow:hidden;padding-bottom:5px}.copy .ink{display:block}.copy .accent{color:#CDF546}
+.viewport{position:absolute;left:884px;top:150px;width:916px;height:780px;overflow:hidden;border-radius:34px;border:1px solid #30302c;background:#121212;z-index:3;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.camera{position:absolute;left:0;top:0;width:1320px;height:2868px;transform-origin:0 0}
+.camera video,.camera img{position:absolute;left:0;top:0;width:1320px;height:2868px;object-fit:contain}
+.subline{position:absolute;left:194px;top:760px;width:665px;font-size:46px;line-height:1.15;font-weight:600;color:#c2c2ba;z-index:5}
+.type-lock{position:absolute;left:152px;top:440px;width:1616px;font-size:174px;line-height:1;font-weight:800;letter-spacing:-2px;z-index:8;text-align:center;white-space:nowrap}.type-lock>span{display:inline-block}.type-lock span span{display:inline-block}.type-lock i{display:inline-block;width:13px;height:130px;margin-left:12px;background:#CDF546}.copy{font-size:142px;top:390px;line-height:1.08;width:730px}.viewport{left:1010px;width:710px;top:150px;height:780px}</style>
+<div data-hf-id="hf-ypfn" id="root" data-composition-id="intro" data-width="1920" data-height="1080"><div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div><div data-hf-id="hf-d1h3" id="intro-stage" class="stage"><div data-hf-id="hf-f5b0" id="intro-typing" class="type-lock"><span data-hf-id="hf-uckh"><span data-hf-id="hf-7q1r" id="intro-g0">I</span><span data-hf-id="hf-k281" id="intro-g1">N</span><span data-hf-id="hf-mro6" id="intro-g2">T</span><span data-hf-id="hf-qrb3" id="intro-g3">R</span><span data-hf-id="hf-g86d" id="intro-g4">O</span><span data-hf-id="hf-vqsv" id="intro-g5">D</span><span data-hf-id="hf-y4ut" id="intro-g6">U</span><span data-hf-id="hf-crhs" id="intro-g7">C</span><span data-hf-id="hf-nfl3" id="intro-g8">I</span><span data-hf-id="hf-8fl5" id="intro-g9">N</span><span data-hf-id="hf-i3xc" id="intro-g10">G</span></span><i data-hf-id="hf-ecmb" id="intro-caret"></i></div><div data-hf-id="hf-vdw0" id="intro-feature" class="copy"><span data-hf-id="hf-yofr" class="row"><span data-hf-id="hf-1m8g" class="ink accent" data-var-text="intro-a">GUIDED</span></span><span data-hf-id="hf-dquv" class="row"><span data-hf-id="hf-spry" class="ink" data-var-text="intro-b">ONBOARDING</span></span></div><div data-hf-id="hf-7tuc" id="intro-viewport" class="viewport" data-layout-allow-overflow="true"><div data-hf-id="hf-zgy1" id="intro-welcome-camera" class="camera" data-layout-allow-overflow="true"><img data-hf-id="hf-b2or" id="intro-welcome-video" src="assets/mojo-welcome-still.png" alt="MOJO welcome screen"></div></div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+const clock={t:0};tl.to(clock,{t:4,duration:4,ease:'none'},0);
+tl.set('#intro-welcome-camera',{x:-40,y:-455,scale:.61},0);
+tl.set('#intro-feature,#intro-viewport',{opacity:0},0);
+tl.set('#intro-typing span span,#intro-caret',{opacity:0},0);
+const typedEvents=[[0,1],[2,2],[6,3],[8,4],[10,5],[14,6],[16,7],[20,8],[22,9],[24,10],[28,11],[30,12],[34,13],[36,14],[40,15],[42,'all']];
+typedEvents.forEach(([f,c])=>{const n=c==='all'?11:Math.max(4,Math.min(11,Math.round(c*11/16)));for(let j=0;j<n;j++)tl.set('#intro-g'+j,{opacity:1},f/30);});
+tl.addLabel('intro-line-done',42/30);tl.set('#intro-caret',{opacity:1},42/30);tl.set('#intro-caret',{opacity:0},62/30);
+tl.to('#intro-typing',{opacity:0,y:-85,duration:.35,ease:'power2.in'},1.75);
+tl.fromTo('#intro-feature',{opacity:0,y:46},{opacity:1,y:0,duration:.6,ease:'power3.out'},2.0);
+tl.fromTo('#intro-viewport',{opacity:0,x:130},{opacity:1,x:0,duration:.8,ease:'power3.out'},2.0);
+tl.to('#intro-stage',{x:-160,duration:.65,ease:'power3.in'},4-.65);
+window.__timelines=window.__timelines||{};window.__timelines["intro"]=tl;
+</script>
+</template>

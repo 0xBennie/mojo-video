@@ -1,0 +1,27 @@
+<template>
+<style>
+@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block}
+*{box-sizing:border-box} #root{position:absolute;inset:0;overflow:hidden;color:#F4F4F2;font-family:'Big Shoulders Display',sans-serif;background:#121211}
+.ground{position:absolute;inset:0;background:radial-gradient(75% 45% at 50% 118%,rgba(26,73,248,.4) 0%,rgba(26,73,248,0) 70%),radial-gradient(120% 95% at 50% 40%,transparent 50%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,#161615 0%,#121211 60%)}
+.stage{position:absolute;inset:0;transform-origin:960px 540px}
+.copy{position:absolute;left:192px;top:328px;width:650px;font-size:110px;font-weight:800;line-height:1.025;letter-spacing:-1.8px;text-transform:uppercase;z-index:5}
+.copy .row{display:block;overflow:hidden;padding-bottom:5px}.copy .ink{display:block}.copy .accent{color:#CDF546}
+.viewport{position:absolute;left:884px;top:150px;width:916px;height:780px;overflow:hidden;border-radius:34px;border:1px solid #30302c;background:#121212;z-index:3;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.camera{position:absolute;left:0;top:0;width:1320px;height:2868px;transform-origin:0 0}
+.camera video{position:absolute;left:0;top:0;width:1320px;height:2868px;object-fit:contain}
+.subline{position:absolute;left:194px;top:760px;width:665px;font-size:46px;line-height:1.15;font-weight:600;color:#c2c2ba;z-index:5}
+</style>
+<div data-hf-id="hf-9k72" id="root" data-composition-id="task" data-width="1920" data-height="1080"><div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div><div data-hf-id="hf-hvf6" id="task-stage" class="stage"><div data-hf-id="hf-43lw" id="task-copy" class="copy"><span data-hf-id="hf-yofr" class="row"><span data-hf-id="hf-px50" id="task-line-0" class="ink accent" data-var-text="task-line-0">CHOOSE YOUR</span></span><span data-hf-id="hf-dquv" class="row"><span data-hf-id="hf-9a0x" id="task-line-1" class="ink" data-var-text="task-line-1">FIRST TASK</span></span></div><div data-hf-id="hf-i8ut" id="task-viewport" class="viewport" data-layout-allow-overflow="true"><div data-hf-id="hf-nex5" id="task-goal-camera" class="camera" data-layout-allow-overflow="true"><video data-hf-id="hf-um1x" id="task-goal-video" class="clip" data-start="0" data-duration="2" data-media-start="32.35" data-playback-rate="0.55" data-track-index="1" src="assets/ScreenRecording_11-09-2026 19-24-54_1.MP4" muted playsinline preload="auto"></video><video data-hf-id="hf-nax6" id="task-plan-video" class="clip" data-start="2" data-duration="5" data-media-start="35.65" data-playback-rate="0.79" data-track-index="2" src="assets/ScreenRecording_11-09-2026 19-24-54_1.MP4" muted playsinline preload="auto"></video></div></div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+const clock={t:0};tl.to(clock,{t:7,duration:7,ease:'none'},0);
+tl.set('#task-goal-camera',{x:8,y:-270,scale:0.69},0);
+tl.fromTo('#task-stage',{x:160},{x:0,duration:.8,ease:'power3.out'},0);
+tl.to('#task-stage',{x:-160,duration:.65,ease:'power3.in'},7-.65);
+tl.fromTo('#task-copy .ink',{y:130},{y:0,duration:.65,stagger:.1,ease:'power3.out'},.12);
+tl.to('#task-goal-camera',{y:-420,scale:0.69,duration:0.9,ease:'power2.inOut'},0.95);
+tl.set('#task-goal-camera',{y:-560},2.0);
+tl.to('#task-goal-camera',{y:-630,scale:0.69,duration:1.2,ease:'power2.inOut'},2.6);
+window.__timelines=window.__timelines||{};window.__timelines["task"]=tl;
+</script>
+</template>

@@ -388,5 +388,55 @@
     "duration": 7.68,
     "sha256": "d5a48b81934c91e36727006aa8d904b6de00ababb94046e7a24176a8a876c78f",
     "bytes": 9281635
+  },
+  {
+    "slug": "onboarding",
+    "title": "新手指引 · HyperFrames",
+    "file": "onboarding.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 45.0,
+    "sha256": "498ef12554332cb4a0ec08ddd3323378123672552fa45e7a0bb1d61ad6ce8e25",
+    "bytes": 8173799
+  },
+  {
+    "slug": "regions",
+    "title": "地区 · HyperFrames",
+    "file": "regions.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 16.1,
+    "sha256": "62d10d3e46136ed423d14ad630b5bc903c91896c588b89fa6deb017735ed3c37",
+    "bytes": 10610415
+  },
+  {
+    "slug": "cpi",
+    "title": "CPI监控套利策略 · HyperFrames",
+    "file": "cpi.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 30.7,
+    "sha256": "85ed5792d5190ae80a2af03437d0b991fbef5726522d6fe10a77522d5746b6c6",
+    "bytes": 9700388
+  },
+  {
+    "slug": "cross-exchange",
+    "title": "binance entropy 套利策略 · HyperFrames",
+    "file": "cross-exchange.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 54.0,
+    "sha256": "17f7d648a24918b62a54e5c02759d4bda11a15118fde30e3731de5d329d0ae4b",
+    "bytes": 8671891
+  },
+  {
+    "slug": "entropy-execution",
+    "title": "Entropy + 执行演示 · HyperFrames",
+    "file": "entropy-execution.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 24.0,
+    "sha256": "036e5d5b8c5cac291fbb0706ee185650cf9f7b92572bee15d0381405b4dd4ddf",
+    "bytes": 11068633
   }
 ]

@@ -1,0 +1,105 @@
+<template>
+<style>
+* { box-sizing: border-box; margin: 0; }
+#root { position:absolute; inset:0; overflow:hidden; background:#f6f7f2; }
+/* MOJO screen-recording ground (MacSkin colours, no fake menu bar) */
+.ground { position:absolute; inset:0; background:
+  radial-gradient(60% 75% at 0% 0%, rgba(205,245,70,.55) 0%, rgba(205,245,70,0) 70%),
+  radial-gradient(55% 70% at 100% 100%, rgba(205,245,70,.62) 0%, rgba(205,245,70,0) 72%),
+  radial-gradient(40% 55% at 0% 100%, rgba(205,245,70,.28) 0%, rgba(205,245,70,0) 70%),
+  radial-gradient(45% 50% at 100% 0%, rgba(232,236,226,.9) 0%, rgba(232,236,226,0) 70%),
+  #f6f7f2; }
+/* Camera: one wrapper the timeline moves; origin top-left so focus maths stay simple */
+#cam { position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; }
+#laptop { position:absolute; inset:0; }
+.contact { position:absolute; left:250px; top:858px; width:1420px; height:60px; border-radius:50%;
+  background:radial-gradient(closest-side, rgba(40,52,10,.28), rgba(40,52,10,0)); }
+.lid { position:absolute; left:322px; top:178px; width:1276px; height:678px; border-radius:26px;
+  background:#0c0c0c; border:2px solid #2b2b2a; }
+.base { position:absolute; left:196px; top:852px; width:1528px; height:24px; border-radius:2px 2px 20px 20px;
+  background:linear-gradient(#e4e6df 0%, #c3c6bd 45%, #8f928a 100%); }
+.notch { position:absolute; left:870px; top:852px; width:180px; height:9px; border-radius:0 0 9px 9px; background:#a9aca3; }
+.screen { position:absolute; left:340px; top:196px; width:1240px; height:642px; overflow:hidden; border-radius:6px; background:#0f0f0f; }
+/* Click on Launch now: a lime glow presses in, a ring spreads out (screen space: 1 px here = zoom x on stage) */
+.tap { position:absolute; left:0; top:0; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%; pointer-events:none;
+  background:radial-gradient(circle, rgba(205,245,70,1) 0%, rgba(205,245,70,.85) 30%, rgba(160,200,30,.45) 55%, rgba(205,245,70,0) 72%); opacity:0; }
+.tap-ring { position:absolute; left:0; top:0; width:30px; height:30px; margin:-15px 0 0 -15px; border-radius:50%; pointer-events:none;
+  border:2px solid #CDF546; box-shadow:0 0 0 1px rgba(18,18,17,.55), inset 0 0 0 1px rgba(18,18,17,.35); opacity:0; }
+/* The app draws Anthropic's mark black on black in Generated Positions; show it on a white disc, as the app does for xyz:ANT */
+.anth-mark { position:absolute; left:1059.5px; top:529px; width:16px; height:16px; border-radius:50%; background:#f2f2f2; opacity:0; pointer-events:none; }
+.anth-mark img { position:absolute; left:2.5px; top:2.5px; width:11px; height:11px; display:block; }
+.screen video { position:absolute; left:0; top:0; width:1240px; height:642px; object-fit:fill; }
+</style>
+<div data-hf-id="hf-wtnc" id="root" data-composition-id="demo" data-width="1920" data-height="1080" data-duration="11.6">
+  <div data-hf-id="hf-htzo" class="ground" data-layout-ignore="true"></div>
+  <div data-hf-id="hf-kgyx" id="cam" data-layout-allow-overflow="true">
+    <div data-hf-id="hf-05qg" id="laptop" data-layout-allow-overflow="true">
+      <div data-hf-id="hf-v0ro" class="contact"></div>
+      <div data-hf-id="hf-zxbn" class="lid"></div>
+      <div data-hf-id="hf-9327" class="base"></div>
+      <div data-hf-id="hf-8kjy" class="notch"></div>
+      <div data-hf-id="hf-tqnr" id="screen" class="screen" data-layout-allow-overflow="true">
+        
+        <video data-hf-id="hf-26gr" id="v-ask" class="clip" src="assets/Clipboard-20261109-075014-962.mp4" muted playsinline data-start="0" data-duration="2" data-media-start="3.4" data-playback-rate="0.3" data-track-index="2"></video>
+        <video data-hf-id="hf-o9vp" id="v-market" class="clip" src="assets/Clipboard-20261109-075014-962.mp4" muted playsinline data-start="2" data-duration="2.4" data-media-start="10.6" data-playback-rate="1.5" data-track-index="2"></video>
+        <video data-hf-id="hf-8cyw" id="v-launch" class="clip" src="assets/Clipboard-20261109-075014-962.mp4" muted playsinline data-start="4.4" data-duration="1.9" data-media-start="64" data-playback-rate="1" data-track-index="2"></video>
+        <video data-hf-id="hf-lu1l" id="v-done" class="clip" src="assets/Clipboard-20261109-075014-962.mp4" muted playsinline data-start="6.3" data-duration="5.3" data-media-start="140.2" data-playback-rate="1" data-track-index="2"></video>
+        <div data-hf-id="hf-jfzw" id="anth-mark" class="anth-mark"><img data-hf-id="hf-ypob" src="assets/logos/anthropic-mark.svg" alt="Anthropic"/></div>
+        <div data-hf-id="hf-nmdl" id="tap" class="tap" style="left:433px;top:475px"></div>
+        <div data-hf-id="hf-1bkv" id="tap-ring" class="tap-ring" style="left:433px;top:475px"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  const tl = gsap.timeline({ paused: true });
+  // Screen geometry: source pixels (2086x1080) -> stage pixels.
+  const SX = 340, SY = 196, S0 = 1240 / 2086;
+  // Framings: focus point in source pixels and zoom over the resting laptop.
+  const F = {
+    wide:    [1043, 555, 1],
+    ask:     [1137, 470, 2.6],
+    market:  [975, 462, 4.4],
+    launch:  [779, 780, 3.0],
+    panel:   [1880, 530, 1.9],
+    holding: [1915, 885, 3.0],
+  };
+  const cam = { fx: F.wide[0], fy: F.wide[1], lz: 0 };
+  const apply = () => {
+    const z = Math.exp(cam.lz);
+    const px = SX + cam.fx * S0, py = SY + cam.fy * S0;
+    gsap.set("#cam", { x: 960 - z * px, y: 540 - z * py, scale: z });
+  };
+  // Camera moves chain exactly: each move starts from the framing the last one ended on.
+  const moves = [
+    // [start, duration, from, to, ease]
+    [0.25, 0.80, "wide", "ask", "power3.inOut"],
+    [1.75, 0.75, "ask", "market", "power3.inOut"],
+    [4.15, 0.70, "market", "launch", "power3.inOut"],
+    [6.00, 0.80, "launch", "holding", "power3.inOut"],
+    [7.70, 3.30, "holding", "wide", "power2.inOut"],
+  ];
+  const st = (k) => ({ fx: F[k][0], fy: F[k][1], lz: Math.log(F[k][2]) });
+  tl.set(cam, st("wide"), 0);
+  tl.call(apply, null, 0);
+  for (const [t, d, a, b, ease] of moves) {
+    tl.fromTo(cam, st(a), { ...st(b), duration: d, ease, onUpdate: apply, immediateRender: false }, t);
+  }
+  // Launch now click: glow lands just before the card turns to Executing (source 65.15 s = local 5.55 s).
+  tl.fromTo("#tap", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power2.out" }, 5.35);
+  tl.fromTo("#tap", { scale: 1 }, { scale: 0.82, duration: 0.08, ease: "power2.in", immediateRender: false }, 5.55);
+  tl.fromTo("#tap", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power2.in", immediateRender: false }, 5.62);
+  tl.fromTo("#tap-ring", { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 2.6, duration: 0.55, ease: "expo.out" }, 5.57);
+  tl.set("#tap-ring", { opacity: 0 }, 0);
+  tl.set("#anth-mark", { opacity: 1 }, 6.3);
+  // The laptop rises in from below, fast in and long settle, as the opening title leaves.
+  tl.fromTo("#laptop", { y: 560 }, { y: 0, duration: 0.8, ease: "expo.out" }, 0);
+  // It leaves the way fomo's does: it dissolves into the ground as the pull-out lands.
+  tl.fromTo("#laptop", { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power2.in", immediateRender: false }, 11.15);
+  apply();
+  window.__timelines = window.__timelines || {};
+  window.__timelines["demo"] = tl;
+})();
+</script>
+</template>

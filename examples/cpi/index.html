@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, height=1080">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #121211;
+        --ink: #F4F4F2;
+        --lime: #CDF546;
+        --grey: #8C8C87;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root { width: 100%; height: 100%; position: relative; }
+      /* MOJO dark stage: near-black ground, corner falloff, blue light from below */
+      #stage {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(75% 45% at 50% 118%, rgba(26,73,248,.55) 0%, rgba(26,73,248,0) 70%),
+          radial-gradient(120% 95% at 50% 40%, rgba(0,0,0,0) 50%, rgba(0,0,0,.55) 100%),
+          linear-gradient(180deg, #161615 0%, #121211 60%);
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-199x" id="root" data-composition-id="main" data-start="0" data-duration="30.7" data-width="1920" data-height="1080">
+      <div data-hf-id="hf-1rt5" id="stage"></div>
+
+      
+      <div data-hf-id="hf-o3f6" id="cover" class="clip" data-composition-id="cover" data-composition-src="compositions/cover.html"
+        data-start="0" data-duration="0.066" data-track-index="0" data-track-kind="graphics" style="z-index: 10"></div>
+
+      <div data-hf-id="hf-tmrq" id="intro" class="clip" data-composition-id="intro" data-composition-src="compositions/intro.html"
+        data-start="0" data-duration="3.4" data-track-index="1" data-track-kind="graphics" style="z-index: 2"></div>
+
+      <div data-hf-id="hf-vo18" id="demo" class="clip" data-composition-id="demo" data-composition-src="compositions/demo.html"
+        data-start="3" data-duration="21.2" data-track-index="2" data-track-kind="graphics" style="z-index: 3"></div>
+
+      <div data-hf-id="hf-h4h9" id="outro" class="clip" data-composition-id="outro" data-composition-src="compositions/outro.html"
+        data-start="24.2" data-duration="3" data-track-index="3" data-track-kind="graphics" style="z-index: 4"></div>
+
+      <video data-hf-id="hf-1kd7" id="ending" class="clip" src="assets/brand/ending-dark.mp4" playsinline data-has-audio="true"
+        data-start="27.2" data-duration="3.5" data-track-index="4"
+        style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: contain; z-index: 5"></video>
+
+      
+      <audio data-hf-id="hf-m1j0" id="bgm" class="clip" src="assets/music/bgm-higgsfield.m4a" data-start="0" data-duration="30.7" data-track-index="30" data-volume="0.6" data-fade-in="0.05" data-fade-out="2"></audio>
+      <audio data-hf-id="hf-tfs7" id="sfx-title" class="clip" src="assets/sfx/impact.wav" data-start="0.3" data-track-index="10" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-qg42" id="sfx-click" class="clip" src="assets/sfx/click.wav" data-start="17.28" data-track-index="11" data-volume="0.8"></audio>
+      <audio data-hf-id="hf-podq" id="sfx-panel" class="clip" src="assets/sfx/pop.wav" data-start="19.9" data-track-index="12" data-volume="0.45"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
