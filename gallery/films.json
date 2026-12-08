@@ -438,5 +438,55 @@
     "duration": 24.0,
     "sha256": "036e5d5b8c5cac291fbb0706ee185650cf9f7b92572bee15d0381405b4dd4ddf",
     "bytes": 11068633
+  },
+  {
+    "slug": "for-you-en",
+    "title": "For You · 英文",
+    "file": "for-you-en.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 33.56,
+    "sha256": "df0133d2cfba71ba49589b6b2b5f54442244f4d3c6bf9e67df6361eea3b576cc",
+    "bytes": 4569486
+  },
+  {
+    "slug": "copy-strategy",
+    "title": "复制 X 上的交易策略",
+    "file": "copy-strategy.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 33.56,
+    "sha256": "fea563c08b943be9b54190156bf3f0ebc5bf00e96d7fcc5972d23c212f7c9dd3",
+    "bytes": 3862058
+  },
+  {
+    "slug": "space-chaos-post",
+    "title": "MOJO Space · Chaos",
+    "file": "space-chaos-post.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 64.36,
+    "sha256": "d93e0b07646258735653b4dee5c805a8845a52afb363aa4d0d7879cff2fbdc02",
+    "bytes": 3717093
+  },
+  {
+    "slug": "space-vava-post",
+    "title": "MOJO Space · Vava",
+    "file": "space-vava-post.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 65.83,
+    "sha256": "fa7ad4f47da7839d159356def673b27e415f5b221bcbb67253ae9dcb75a9f872",
+    "bytes": 4236019
+  },
+  {
+    "slug": "official-launch",
+    "title": "MOJO 正式上线",
+    "file": "official-launch.mp4",
+    "width": 2560,
+    "height": 1440,
+    "duration": 89.98,
+    "sha256": "491fc1d198fb9bc71e0f34d3fa85693a19d5b25a0ec12a98dbf392d4e13e4e9c",
+    "bytes": 88329943
   }
 ]

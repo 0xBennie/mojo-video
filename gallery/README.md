@@ -48,3 +48,8 @@
 | [CPI监控套利策略 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/cpi.mp4) | 1920×1080 | 0:30 |
 | [binance entropy 套利策略 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/cross-exchange.mp4) | 1920×1080 | 0:54 |
 | [Entropy + 执行演示 · HyperFrames](https://github.com/0xBennie/mojo-video/releases/download/films-v1/entropy-execution.mp4) | 1920×1080 | 0:24 |
+| [For You · 英文](https://github.com/0xBennie/mojo-video/releases/download/films-v1/for-you-en.mp4) | 1920×1080 | 0:33 |
+| [复制 X 上的交易策略](https://github.com/0xBennie/mojo-video/releases/download/films-v1/copy-strategy.mp4) | 1920×1080 | 0:33 |
+| [MOJO Space · Chaos](https://github.com/0xBennie/mojo-video/releases/download/films-v1/space-chaos-post.mp4) | 1920×1080 | 1:04 |
+| [MOJO Space · Vava](https://github.com/0xBennie/mojo-video/releases/download/films-v1/space-vava-post.mp4) | 1920×1080 | 1:05 |
+| [MOJO 正式上线](https://github.com/0xBennie/mojo-video/releases/download/films-v1/official-launch.mp4) | 2560×1440 | 1:29 |

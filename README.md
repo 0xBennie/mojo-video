@@ -37,10 +37,10 @@ npm run render -- Run-Landscape out/market-cap.mp4
 | 品牌片尾和桌面录屏外框 | [品牌组件](brand) |
 | Claude 版 MOJO Flip 的拍摄感与合成 | [Flip](examples/flip/index.tsx) |
 | 保留原声、替换中英文字幕 | [采访组件](examples/interview/index.tsx) |
-| 多段 HTML 动效如何接成 25 秒短片 | [稳定币订阅](examples/stablecoin/index.html) |
+| 多段 HTML 动效如何接成 25 秒短片 | [稳定币订阅完整可编辑工程](examples/stablecoin/README.md) |
 | Hypit 场景与渲染部件 | [Hypit 源码](examples/hypit) |
 
-市值示例自带数据和图片。其他工程展示具体实现，录屏、人物原声、第三方音乐和字体需自行提供。可以先从作品目录观看对应成片，再读源码里引用的 `staticFile(...)` 确认替换素材的位置。
+市值示例自带数据和图片，稳定币订阅工程包含独立预览和导出所需素材。其余工程展示具体实现，录屏、人物原声、第三方音乐和字体需自行提供。可以先从作品目录观看对应成片，再读源码里引用的 `staticFile(...)` 确认替换素材的位置。
 
 ## 许可
 
