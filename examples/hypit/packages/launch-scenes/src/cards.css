@@ -1,0 +1,7 @@
+/* Scene · cards: the black title field on its own — a step line, then the end card */
+.field{position:absolute;inset:0;background:#0a0a0a;overflow:hidden}
+.tb span,.tc span{font-size:96px;letter-spacing:-3px}
+.mark{position:absolute;left:960px;top:470px;width:600px;height:249px;display:none;transform-origin:50% 50%}
+.mark .wm path{fill:#CDF546}
+.tl span{top:668px;font-size:52px;letter-spacing:-1px;font-weight:500}
+.url{position:absolute;left:960px;top:738px;font-family:var(--fm);font-size:30px;letter-spacing:1px;color:#a3a3a3;opacity:0;white-space:nowrap}

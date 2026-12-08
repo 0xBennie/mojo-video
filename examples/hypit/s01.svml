@@ -1,0 +1,24 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="spatial" from="@hypit/spatial@1"/>
+  <import as="fonts" from="@hypit/fonts-open@1"/>
+  <import as="media" from="@hypit/media@1"/>
+  <import as="mojo" from="@mojo/launch-scenes@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="render" from="@hypit/render-hyperframes@1"/>
+  <import as="style" source="./s01.svs"/>
+
+  <time:Clock id="film-clock" frame-rate="60"/>
+  <time:Timeline id="film" clock={film-clock} end="17s"/>
+  <spatial:Canvas id="canvas" width="1920" height="1080"/>
+  <fonts:Stack id="display" family="inter" weight="600" style="normal"/>
+  <fonts:Stack id="body" family="inter" weight="400" style="normal"/>
+  <media:Font id="title-face" src="./assets/fonts/ZCOOLQingKeHuangYou.subset.woff2" weight="400" style="normal"/>
+  <media:Font id="mono-face" src="./assets/fonts/GeistMono.subset.woff2" weight="400" style="normal"/>
+  <mojo:Scene id="s01" scene="opening" timeline={film.timeline} canvas={canvas} font={display} body-font={body} title-font={title-face} mono-font={mono-face} frame-rate="60" during="program"/>
+  <film:Film id="main" canvas={canvas} timeline={film.timeline} appearance={style.film.main}>
+    <film:Track source={s01.track}/>
+  </film:Film>
+  <render:Video id="final" composition={main.composition} timeline={film.timeline}/>
+</svml>

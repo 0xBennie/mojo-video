@@ -1,0 +1,48 @@
+<template><style>@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf')}
+*{box-sizing:border-box;margin:0}
+#root{position:absolute;inset:0;background:#08080a;color:#f4f4f5;overflow:hidden;font-family:'SF Pro Display','SF Pro Text','Helvetica Neue',Arial,sans-serif}
+.rings{position:absolute;inset:0;overflow:hidden}
+.ring{position:absolute;left:50%;border-radius:50%;transform:translateX(-50%)}
+.ring.r1{width:2300px;height:1700px;top:330px;background:rgba(205,245,70,.022)}
+.ring.r2{width:1720px;height:1300px;top:470px;background:rgba(205,245,70,.026)}
+.ring.r3{width:1180px;height:940px;top:600px;background:rgba(205,245,70,.03)}
+.ring.r4{width:720px;height:620px;top:720px;background:rgba(205,245,70,.036)}
+.cam{position:absolute;inset:0;perspective:3200px}
+.phone{position:absolute;left:50%;top:50%;width:1400px;height:2764px;margin-left:-700px;margin-top:-1382px;border-radius:224px;background:linear-gradient(140deg,#5b5b62 0%,#26262b 9%,#121215 30%,#0d0d10 55%,#1f1f24 84%,#4c4c53 100%);box-shadow:0 0 0 2px #050506,inset 0 0 0 3px rgba(255,255,255,.26),inset 0 0 0 7px #1a1a1e,inset 0 0 0 13px #070708,0 140px 240px rgba(0,0,0,.72),0 40px 70px rgba(0,0,0,.55)}.phone::before{content:'';position:absolute;left:-12px;top:560px;width:14px;height:190px;border-radius:7px 0 0 7px;background:linear-gradient(90deg,#3d3d43,#6a6a72 60%,#2a2a2f);box-shadow:0 260px 0 0 #4a4a50}.phone::after{content:'';position:absolute;right:-12px;top:700px;width:14px;height:320px;border-radius:0 7px 7px 0;background:linear-gradient(270deg,#3d3d43,#6a6a72 60%,#2a2a2f)}.screen::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:20;background:linear-gradient(116deg,rgba(255,255,255,0) 34%,rgba(255,255,255,.07) 43%,rgba(255,255,255,.02) 50%,rgba(255,255,255,0) 58%),radial-gradient(120% 60% at 50% -10%,rgba(255,255,255,.05),rgba(255,255,255,0) 60%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.05)}
+.screen{position:absolute;left:40px;top:40px;width:1320px;height:2684px;border-radius:186px;overflow:hidden;background:#131313}
+.screen video,.screen img{position:absolute;left:0;top:0;width:1320px;height:2684px;display:block}
+.display{font-family:'Big Shoulders Display',sans-serif;font-weight:800;line-height:.92;letter-spacing:-.01em;text-transform:uppercase}
+.lime{color:#CDF546}
+#proof-glow{position:absolute;left:50%;bottom:-520px;width:1700px;height:900px;margin-left:-850px;border-radius:50%;background:radial-gradient(closest-side,rgba(205,245,70,.10),rgba(205,245,70,0))}
+#proof-screen{position:absolute;inset:0;background:#121212;z-index:1}
+#proof-group{position:absolute;left:50%;top:318px;width:1180px;margin-left:-590px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:46px}
+#proof-toast{display:flex;align-items:center;gap:26px;background:#f4f4f5;border-radius:999px;padding:30px 62px 30px 44px;color:#111;font-size:62px;font-weight:600;letter-spacing:-.005em;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#proof-check{width:66px;height:66px;flex:none;display:block}
+#proof-card{width:1180px;background:#1b1b1b;border:2px solid #2c2c2c;border-radius:56px;padding:46px 56px;display:flex;align-items:center;gap:40px}
+#proof-usdt{width:132px;height:132px;flex:none;display:block}
+#proof-mid{flex:1}
+#proof-chain{font-size:62px;font-weight:500;color:#f4f4f5}
+#proof-status{font-size:44px;color:#9a9a9a;margin-top:8px}
+#proof-right{text-align:right}
+#proof-amt{font-size:62px;font-weight:500;color:#f4f4f5}
+#proof-usd{font-size:40px;color:#9a9a9a;margin-top:10px}
+</style><div data-hf-id="hf-nxq0" id="root" data-composition-id="proof" data-duration="3.2" data-width="1920" data-height="1080"><div data-hf-id="hf-wpll" id="proof-glow"></div><div data-hf-id="hf-2sbq" id="proof-screen"></div>
+<div data-hf-id="hf-8wop" class="cam" id="proof-cam"><div data-hf-id="hf-feuv" class="phone" id="proof-phone"><div data-hf-id="hf-cdmk" class="screen"><video data-hf-id="hf-e4hw" id="proof-pro" class="clip" src="assets/footage/pro.mp4" data-start="1.6" data-duration="1.6" data-media-start="2.5" muted playsinline></video></div></div></div>
+<div data-hf-id="hf-k6tn" id="proof-group"><div data-hf-id="hf-b6uj" id="proof-toast"><svg data-hf-id="hf-0h82" id="proof-check" viewBox="0 0 24 24"><circle data-hf-id="hf-ld35" cx="12" cy="12" r="10" fill="none" stroke="#6cc04a" stroke-width="1.8"/><path data-hf-id="hf-iodl" d="M7.5 12.3l3 3 6-6.3" fill="none" stroke="#6cc04a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-hf-id="hf-51yg" id="proof-toast-text">Pro membership activated</span></div>
+<div data-hf-id="hf-m63w" id="proof-card"><img data-hf-id="hf-tgmn" id="proof-usdt" src="assets/brand/usdt-icon.svg" alt="USDT"><div data-hf-id="hf-p4t8" id="proof-mid"><div data-hf-id="hf-6n1c" id="proof-chain">USDT · bnb_chain</div><div data-hf-id="hf-ofmp" id="proof-status">Confirmed</div></div><div data-hf-id="hf-6ek4" id="proof-right"><div data-hf-id="hf-pq8y" id="proof-amt">99</div><div data-hf-id="hf-j6fu" id="proof-usd">$99.00</div></div></div></div></div><script>(()=>{const tl=gsap.timeline({paused:true});
+
+tl.fromTo('#proof-screen',{opacity:1},{opacity:0,duration:.45,ease:'power2.out'},0);
+tl.fromTo('#proof-glow',{opacity:.4},{opacity:1,duration:.6,ease:'power2.out'},0);
+tl.fromTo('#proof-toast',{scale:.77,y:139,filter:'blur(5px)'},{scale:1,y:0,filter:'blur(0px)',duration:.7,ease:'expo.out'},0);
+gsap.set('#proof-card',{opacity:0});
+tl.fromTo('#proof-card',{opacity:0,y:100,filter:'blur(10px)'},{opacity:1,y:0,filter:'blur(0px)',duration:.6,ease:'expo.out'},.5);
+tl.fromTo('#proof-usdt',{scale:.55,rotation:-25},{scale:1,rotation:0,duration:.7,ease:'expo.out'},.56);
+tl.to('#proof-group',{y:-24,duration:1.0,ease:'none'},.75);
+tl.to('#proof-group',{y:-300,scale:.88,opacity:0,filter:'blur(8px)',duration:.36,ease:'power2.in'},1.68);
+gsap.set('#proof-phone',{scale:.62,y:1700,x:0});
+tl.to('#proof-phone',{y:1250,duration:.45,ease:'power2.in'},1.55);
+tl.to('#proof-phone',{y:510,duration:.65,ease:'expo.out'},2.0);
+tl.to('#proof-phone',{scale:1.05,y:863,duration:.55,ease:'power2.in'},2.65);
+tl.to('#proof-cam',{filter:'blur(7px)',duration:.3,ease:'power3.in'},2.9);
+
+window.__timelines=window.__timelines||{};window.__timelines['proof']=tl;})();</script></template>

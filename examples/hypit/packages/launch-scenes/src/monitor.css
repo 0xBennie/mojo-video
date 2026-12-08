@@ -1,0 +1,58 @@
+/* Scene · monitor: Running agents → one agent's detail → its execution trace landing row by row */
+.chat{position:absolute;left:330px;top:72px;right:447px;bottom:0}
+.chat .chat-head{right:40px}
+.feed{position:absolute;left:120px;top:150px;width:760px}
+.when{text-align:center;font-size:17px;color:#7c7c7c;margin:30px 0 22px}
+.push{border-left:3px solid #3a3a3a;padding:4px 0 4px 26px;margin-bottom:26px;display:flex;flex-direction:column;gap:9px}
+.push small{font-size:17px;color:#8a8a8a}
+.push b{font-weight:500;font-size:24px;color:#f2f2f2}
+.push em{font-style:normal;font-size:17px;color:#8a8a8a}
+
+.panel{position:absolute;top:72px;right:0;width:447px;bottom:0;background:#121212;border-left:1px solid #222;overflow:hidden}
+.pv{position:absolute;inset:0;padding:0 34px;box-sizing:border-box}
+.p-head{position:relative;padding-top:52px;height:150px;box-sizing:border-box}
+.p-head h3,.d-head h3{margin:0;font-family:var(--fd);font-weight:600;font-size:34px;color:#fff;letter-spacing:-.3px}
+.p-head .sub{margin-top:10px;font-size:21px;color:#8a8a8a}
+.x{position:absolute;right:0;top:56px;font-size:22px;color:#cfcfcf}
+.agent{position:relative;padding:22px 30px 22px 0;display:flex;flex-direction:column;gap:7px;opacity:0;border-radius:14px}
+.agent b{font-weight:600;font-size:24px;color:#fff}
+.agent span{font-size:20px;color:#8f8f8f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.agent i{position:absolute;right:4px;top:44px;font-style:normal;color:#777;font-size:22px}
+.hl{position:absolute;left:-14px;right:-14px;top:6px;bottom:6px;border-radius:14px;background:#1d1d1d;opacity:0}
+
+.detail{transform:translateX(447px)}
+.d-head{position:relative;display:flex;align-items:center;gap:22px;padding-top:40px;height:150px;box-sizing:border-box}
+.d-head h3{width:270px;line-height:1.15}
+.back{font-size:30px;color:#bbb}
+.d-head .x{top:70px}
+.dg{opacity:0}
+.run{display:inline-flex;align-items:center;gap:10px;background:#18230f;color:#C6F33C;font-size:19px;font-weight:600;padding:9px 18px;border-radius:999px}
+.run i{width:9px;height:9px;border-radius:50%;background:#C6F33C}
+.muted{margin:18px 0 6px;font-size:19px;color:#8a8a8a}
+.sec{border-top:1px solid #222;padding:24px 0;margin-top:14px}
+.sec h4{margin:0 0 14px;font-weight:600;font-size:22px;color:#fff;display:flex}
+.sec h4 em{margin-left:auto;font-style:normal;font-weight:400;font-size:18px;color:#7a7a7a}
+.sec p{margin:0;font-size:19px;line-height:1.6;color:#8f8f8f}
+.tl{display:flex;flex-direction:column;gap:16px}
+.tr1{position:relative;padding-left:40px;display:flex;flex-direction:column;gap:6px;font-size:17px;color:#8f8f8f}
+.tr1 b{font-weight:400;font-size:20px;color:#bdbdbd}
+.tr1 u{position:absolute;left:0;top:3px;width:18px;height:18px;border:1.5px solid #555;border-radius:50%;box-sizing:border-box}
+.btns{position:absolute;left:34px;right:34px;bottom:30px;display:flex;gap:16px}
+.btns span{flex:1;height:58px;border-radius:999px;background:#262626;color:#bbb;font-size:21px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.btns .stop{background:#3a1416;color:#EE4047}
+
+.veil{position:absolute;inset:0;background:#000;opacity:0}
+.trace{position:absolute;top:0;right:0;width:520px;bottom:0;background:#121212;border-left:1px solid #222;padding:0 40px;box-sizing:border-box;transform:translateX(560px);overflow:hidden}
+.t-head{display:flex;align-items:center;justify-content:space-between;padding-top:44px}
+.t-head h3{margin:0;font-family:var(--fd);font-weight:600;font-size:32px;color:#fff}
+.xc{width:52px;height:52px;border-radius:50%;background:#232323;display:flex;align-items:center;justify-content:center;color:#ccc;font-size:20px}
+.t-tabs{display:flex;gap:40px;margin-top:44px;font-size:21px;color:#7a7a7a}.t-tabs b{color:#fff;font-weight:600}
+.t-day{margin-top:24px;font-size:20px;color:#8a8a8a}
+.t-rows{position:absolute;left:40px;right:40px;top:300px;bottom:0}
+.row-t{position:absolute;left:0;right:0;top:0;padding:0 0 0 52px;display:flex;flex-direction:column;gap:8px;font-size:18px;color:#8f8f8f;opacity:0}
+.row-t b{font-weight:400;font-size:22px;color:#f0f0f0}
+.row-t .d{font-size:20px;color:#9a9a9a;line-height:1.5}
+.row-t u{position:absolute;left:0;top:2px;width:22px;height:22px;border:1.5px solid #5a5a5a;border-radius:50%;box-sizing:border-box}
+.row-t u::after{content:"";position:absolute;left:5px;top:3px;width:8px;height:5px;border-left:1.5px solid #8a8a8a;border-bottom:1.5px solid #8a8a8a;transform:rotate(-45deg)}
+.row-t s{position:absolute;left:10px;top:30px;bottom:-14px;width:1.5px;background:#2e2e2e;text-decoration:none}
+.row-t .fl{position:absolute;left:-16px;right:-16px;top:-10px;bottom:-6px;border-radius:12px;background:#C6F33C;opacity:0}

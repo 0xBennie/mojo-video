@@ -1,0 +1,24 @@
+{
+  "name": "@mojo/launch-scenes",
+  "version": "0.0.0-dev",
+  "private": true,
+  "type": "module",
+  "hypit": {
+    "activation": "./dist/activation.js"
+  },
+  "exports": {
+    ".": "./dist/render.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && cp src/common.css src/common.client.js src/opening.html src/opening.css src/opening.client.js src/playbooks.html src/playbooks.css src/playbooks.client.js src/monitor.html src/monitor.css src/monitor.client.js src/boards.html src/boards.css src/boards.client.js src/chats.html src/chats.css src/chats.client.js src/cards.html src/cards.css src/cards.client.js src/parallel.html src/parallel.css src/parallel.client.js src/traders.html src/traders.css src/traders.client.js src/btc-1h.json dist/"
+  },
+  "devDependencies": {
+    "@hypit/hypit": "0.2.10",
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  }
+}

@@ -1,0 +1,51 @@
+/* Shared by every scene: shell (top bar, sidebar), camera rig, title card, outro. Sizes are the 10-03 web recording × 1.27. */
+:scope{background:#111111;overflow:hidden;color:#f2f2f2;font-family:var(--fb, sans-serif);-webkit-font-smoothing:antialiased}
+.probes{position:absolute;left:-4000px;top:0;opacity:0}
+.stage{position:absolute;inset:0;overflow:hidden}
+.cam{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;will-change:transform}
+.app{position:absolute;inset:0;background:#111111}
+
+/* top bar */
+.topbar{position:absolute;left:0;top:0;right:0;height:72px;display:flex;align-items:center;border-bottom:1px solid #1d1d1d}
+.wordmark{width:80px;height:34px;margin-left:24px}
+.wm path{fill:#f2f2f2}
+.ticker{display:flex;gap:30px;margin-left:44px;font-size:17px;color:#cfcfcf;white-space:nowrap}
+.ticker b{color:#f2f2f2;font-weight:600;margin-right:6px}
+.ticker i{font-style:normal;margin-left:6px}
+.dn{color:#EE4047}.up{color:#C6F33C}
+.tb-right{margin-left:auto;margin-right:26px;display:flex;gap:22px;align-items:center}
+.invite{background:#C6F33C;color:#121211;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.ico{width:22px;height:22px;border:2px solid #9a9a9a;border-radius:6px}
+
+/* sidebar */
+.side{position:absolute;left:0;top:72px;width:330px;bottom:0;border-right:1px solid #1d1d1d;padding:28px 18px;box-sizing:border-box}
+.row{display:flex;align-items:center;gap:16px;font-size:21px;color:#ededed;height:52px;padding-left:12px}
+.row svg{width:26px;height:26px;fill:none;stroke:#e8e8e8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.recent-label{margin:30px 0 10px 12px;font-size:16px;color:#7a7a7a}
+.item{font-size:19px;color:#dcdcdc;height:48px;line-height:48px;padding-left:12px;border-radius:12px;white-space:nowrap}
+.item.on{background:#1c1c1c}
+
+/* chat header, shared by every conversation view */
+.chat-head{position:absolute;left:40px;right:300px;top:26px;font-family:var(--fd);font-weight:600;font-size:24px;color:#fff;white-space:nowrap;overflow:hidden}
+.agents{position:absolute;left:40px;top:84px;font-size:17px;color:#9b9b9b;display:flex;align-items:center;gap:10px}
+.pulse{width:9px;height:9px;border-radius:50%;background:#C6F33C}
+.head-right{position:absolute;right:30px;top:80px;display:flex;align-items:center;gap:22px;font-size:16px;color:#8a8a8a}
+.unread{background:#f2f2f2;color:#121211;font-weight:600;font-size:14px;padding:4px 11px;border-radius:999px}
+
+/* overlays: black title field with a slow dark sheen */
+.wipe{position:absolute;inset:0;background:#0a0a0a;transform:translateX(1920px);overflow:visible;display:none}
+.dim{position:absolute;inset:0;background:#0a0a0a;opacity:0;pointer-events:none}
+.sheen{position:absolute;inset:0;overflow:hidden}
+.sheen i{position:absolute;left:0;top:0;width:1500px;height:520px;border-radius:50%;transform-origin:50% 50%;will-change:transform}
+.sheen i:nth-child(1){background:radial-gradient(closest-side,rgba(255,255,255,.085),rgba(255,255,255,.03) 55%,rgba(255,255,255,0))}
+.sheen i:nth-child(2){width:1100px;height:300px;background:radial-gradient(closest-side,rgba(255,255,255,.06),rgba(255,255,255,0))}
+.sheen i:nth-child(3){width:1700px;height:640px;background:radial-gradient(closest-side,rgba(255,255,255,.035),rgba(255,255,255,0))}
+.edge{position:absolute;left:-220px;top:0;width:220px;height:1080px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.07) 85%,rgba(255,255,255,.16))}
+.titles{position:absolute;inset:0;pointer-events:none}
+.title{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none}
+.title span{position:absolute;left:960px;top:540px;font-family:var(--fd);font-weight:600;font-size:132px;letter-spacing:-4px;color:#f4f4f2;white-space:nowrap;opacity:0}
+.tout{z-index:2}
+.tout span{font-size:112px;letter-spacing:-3.5px}
+.pill{position:absolute;z-index:1;left:960px;top:540px;height:86px;border-radius:43px;background:#171717;border:1px solid #2c2c2c;box-sizing:border-box;opacity:0}
+.pbtn{position:absolute;right:9px;top:9px;width:66px;height:66px;border-radius:50%;background:#C6F33C;display:flex;align-items:center;justify-content:center}
+.pbtn svg{width:32px;height:32px;fill:none;stroke:#121211;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}

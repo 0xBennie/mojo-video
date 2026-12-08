@@ -1,0 +1,141 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "clips": [
+    {
+      "at": 0,
+      "phase": "loop-in",
+      "push": 1.06,
+      "frames": 85,
+      "src": "cbb1e1551577.mp4",
+      "trim": 6
+    },
+    {
+      "at": 85,
+      "phase": "summary",
+      "ui": {
+        "w": 880,
+        "h": 1910,
+        "x": 110,
+        "y": 420,
+        "rx": 34,
+        "ry": -8,
+        "rz": -13,
+        "scale": 2.6,
+        "focusY": 36,
+        "drift": [
+          -70,
+          -30
+        ]
+      },
+      "frames": 28,
+      "src": "9e15b6926878.webp",
+      "trim": 0
+    },
+    {
+      "at": 113,
+      "phase": "apex",
+      "push": 1.05,
+      "frames": 56,
+      "src": "01b0a0740d2e.mp4",
+      "trim": 60
+    },
+    {
+      "at": 169,
+      "phase": "loop-out",
+      "push": 1.03,
+      "frames": 28,
+      "src": "cbb1e1551577.mp4",
+      "trim": 108
+    },
+    {
+      "at": 197,
+      "phase": "exit",
+      "push": 1.04,
+      "frames": 28,
+      "src": "5543ab6e3596.mp4",
+      "trim": 3
+    },
+    {
+      "at": 225,
+      "phase": "trace",
+      "ui": {
+        "w": 810,
+        "h": 680,
+        "x": 200,
+        "y": -60,
+        "rx": 30,
+        "ry": 10,
+        "rz": 11,
+        "scale": 2.9,
+        "focusY": 66,
+        "drift": [
+          60,
+          -25
+        ],
+        "tick": {
+          "x": 75,
+          "y": 436,
+          "d": 30,
+          "at": 6
+        }
+      },
+      "frames": 28,
+      "src": "9c7c1b84e71e.webp",
+      "trim": 0
+    },
+    {
+      "at": 253,
+      "phase": "brand",
+      "frames": 86,
+      "src": "b5fc8bb65ad9.png",
+      "trim": 0
+    }
+  ],
+  "audio": [
+    {
+      "at": 0,
+      "gain": 0.8,
+      "frames": 339,
+      "src": "b8a4a835eb34.mp3",
+      "trim": 0
+    },
+    {
+      "at": 0,
+      "gain": 1.0,
+      "frames": 339,
+      "src": "e6bb9e2679fb.wav",
+      "trim": 0
+    }
+  ],
+  "text": [
+    {
+      "at": 4,
+      "text": "Flip the way you trade.",
+      "frames": 76
+    },
+    {
+      "at": 86,
+      "text": "Your rules.",
+      "frames": 26
+    },
+    {
+      "at": 116,
+      "text": "Your approval.",
+      "frames": 51
+    },
+    {
+      "at": 170,
+      "text": "Mojo executes.",
+      "frames": 81
+    },
+    {
+      "at": 258,
+      "text": "Your personal autopilot",
+      "frames": 78
+    }
+  ],
+  "audio_required": true,
+  "frames": 339
+}

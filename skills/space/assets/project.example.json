@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": {
+    "id": "replace-with-space-id",
+    "url": "",
+    "audio": "assets/source.m4a"
+  },
+  "speakers": {
+    "host": {
+      "name": "Host name",
+      "role": "Host",
+      "avatar": "assets/host.jpg",
+      "evidence": "Replace with event identity evidence",
+      "avatar_evidence": "Replace with profile evidence"
+    },
+    "guest": {
+      "name": "Guest name",
+      "role": "Guest",
+      "avatar": "assets/guest.jpg",
+      "evidence": "Replace with event identity evidence",
+      "avatar_evidence": "Replace with profile evidence"
+    }
+  },
+  "ending_seconds": 0,
+  "clips": [
+    {
+      "id": "first-clip",
+      "speaker_ids": [
+        "host",
+        "guest"
+      ],
+      "speed": 1.05,
+      "lead_in": 0.12,
+      "outro_hold": 0.45,
+      "keep": [
+        {
+          "id": "question",
+          "start": 0,
+          "end": 3,
+          "speaker": "host"
+        },
+        {
+          "id": "answer",
+          "start": 4,
+          "end": 9,
+          "speaker": "guest"
+        }
+      ],
+      "captions": [
+        {
+          "id": "question-text",
+          "speaker": "host",
+          "ranges": [
+            {
+              "edit": "question",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "texts": {
+            "en": {
+              "text": "Replace with the real question."
+            }
+          }
+        },
+        {
+          "id": "answer-text",
+          "speaker": "guest",
+          "ranges": [
+            {
+              "edit": "answer",
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "texts": {
+            "en": {
+              "text": "Replace with the real answer."
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "language": "en",
+          "style": "classic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<template><style>@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf')}
+*{box-sizing:border-box;margin:0}
+#root{position:absolute;inset:0;background:#08080a;color:#f4f4f5;overflow:hidden;font-family:'SF Pro Display','SF Pro Text','Helvetica Neue',Arial,sans-serif}
+.rings{position:absolute;inset:0;overflow:hidden}
+.ring{position:absolute;left:50%;border-radius:50%;transform:translateX(-50%)}
+.ring.r1{width:2300px;height:1700px;top:330px;background:rgba(205,245,70,.022)}
+.ring.r2{width:1720px;height:1300px;top:470px;background:rgba(205,245,70,.026)}
+.ring.r3{width:1180px;height:940px;top:600px;background:rgba(205,245,70,.03)}
+.ring.r4{width:720px;height:620px;top:720px;background:rgba(205,245,70,.036)}
+.cam{position:absolute;inset:0;perspective:3200px}
+.phone{position:absolute;left:50%;top:50%;width:1400px;height:2764px;margin-left:-700px;margin-top:-1382px;border-radius:224px;background:#1d1d20;box-shadow:inset 0 0 0 4px #3b3b40,inset 0 0 0 14px #111113,0 80px 200px rgba(0,0,0,.65)}
+.screen{position:absolute;left:40px;top:40px;width:1320px;height:2684px;border-radius:186px;overflow:hidden;background:#131313}
+.screen video,.screen img{position:absolute;left:0;top:0;width:1320px;height:2684px;display:block}
+.display{font-family:'Big Shoulders Display',sans-serif;font-weight:800;line-height:.92;letter-spacing:-.01em;text-transform:uppercase}
+.lime{color:#CDF546}
+#root{background:#000}
+.line{position:absolute;left:0;right:0;top:50%;text-align:center;white-space:nowrap}
+.w{display:inline-block}
+#words-a{font-size:150px;margin-top:-70px}
+#words-b{font-size:140px;margin-top:-66px}
+#words-b .w{opacity:0}
+</style><div data-hf-id="hf-uedo" id="root" data-composition-id="words" data-duration="3.7" data-width="1920" data-height="1080"><div data-hf-id="hf-znk3" class="line display" id="words-a"><span data-hf-id="hf-uzix" class="w" id="wa1">One</span> <span data-hf-id="hf-nv93" class="w" id="wa2">message</span> <span data-hf-id="hf-ibbs" class="w" id="wa3">to</span> <span data-hf-id="hf-e6l8" class="w" id="wa4">go</span> <span data-hf-id="hf-ebeu" class="w" id="wa5">Pro</span></div>
+<div data-hf-id="hf-os2g" class="line display" id="words-b"><span data-hf-id="hf-qoys" class="w" id="wb1">Paid from</span> <span data-hf-id="hf-56te" class="w" id="wb2">your</span> <span data-hf-id="hf-ncr3" class="w lime" id="words-mojo">MOJO</span> <span data-hf-id="hf-52oh" class="w" id="wb3">wallet</span></div></div><script>(()=>{const tl=gsap.timeline({paused:true});
+
+const IN={opacity:1,y:0,filter:'blur(0px)',duration:.36,ease:'expo.out'};
+const FROM={opacity:0,y:24,filter:'blur(12px)'};
+tl.fromTo('#wa1',{opacity:.85,scale:1.1,filter:'blur(3px)'},{opacity:1,scale:1,filter:'blur(0px)',duration:.36,ease:'expo.out'},0);
+['#wa2','#wa3','#wa4','#wa5'].forEach((s,i)=>tl.fromTo(s,FROM,IN,.07*(i+1)));
+tl.to('#words-a',{scale:.86,opacity:0,filter:'blur(8px)',duration:.14,ease:'power2.in'},1.38);
+// "PAID FROM" lands huge in the centre, then shrinks into its place in the line (offset measured from the laid-out line)
+const toCentre=()=>{const e=document.querySelector('#wb1');return 960-(e.offsetLeft+e.offsetWidth/2);};
+tl.fromTo('#wb1',{opacity:0,scale:2.6,x:toCentre,filter:'blur(16px)'},{opacity:1,scale:2.25,x:toCentre,filter:'blur(0px)',duration:.45,ease:'expo.out',immediateRender:false},1.5);
+tl.to('#wb1',{scale:1,x:0,duration:.45,ease:'power3.inOut'},2.02);
+tl.fromTo('#wb2',FROM,IN,2.44);
+tl.fromTo('#words-mojo',{opacity:0,scale:1.22,filter:'blur(12px)'},{opacity:1,scale:1,filter:'blur(0px)',duration:.42,ease:'expo.out'},2.54);
+tl.fromTo('#wb3',FROM,IN,2.66);
+tl.to('#words-b',{scale:1.14,opacity:0,filter:'blur(10px)',duration:.2,ease:'power3.in'},3.5);
+
+window.__timelines=window.__timelines||{};window.__timelines['words']=tl;})();</script></template>

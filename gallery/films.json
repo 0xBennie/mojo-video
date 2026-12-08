@@ -1,0 +1,392 @@
+[
+  {
+    "slug": "affiliate",
+    "title": "推广计划",
+    "file": "affiliate.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 33.77,
+    "sha256": "5f1f1d91a9e1d588dedef2a1db9ecdf5feac0beb01a495f991ff06e2a959a494",
+    "bytes": 28522526
+  },
+  {
+    "slug": "bitcoin-at-18",
+    "title": "比特币白皮书 18 周年",
+    "file": "bitcoin-at-18.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 26.5,
+    "sha256": "4c0c05a819f55612a9ae0b25da5b38df62ece1abf6471d91c8f21486f215e8c2",
+    "bytes": 18172892
+  },
+  {
+    "slug": "take",
+    "title": "MOJO Take",
+    "file": "take.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 36.0,
+    "sha256": "7d547a87afc1c255aaf381408720d1756e0a1084d98c2ea43f87d9f1e3bc2a6a",
+    "bytes": 12792165
+  },
+  {
+    "slug": "overnight-agent",
+    "title": "夜间盯盘 Agent",
+    "file": "overnight-agent.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 34.98,
+    "sha256": "c09d11145da7d84a56843f5ed3e05fafbe327fede8628058607bb92d121e8b4e",
+    "bytes": 15069611
+  },
+  {
+    "slug": "news-trade",
+    "title": "从新闻到交易",
+    "file": "news-trade.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 14.5,
+    "sha256": "fc4bfd7d51b30c8b8ae452340ac210ea9e44ad83572bee528ec9c80788c8c9f0",
+    "bytes": 7623485
+  },
+  {
+    "slug": "soxl-fomc",
+    "title": "FOMC 夜间监控",
+    "file": "soxl-fomc.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 26.3,
+    "sha256": "6a23650d7c9b194ed37c7a7b0ab7cce3c6baf30ee6a7813ea30049025fdc891b",
+    "bytes": 11260368
+  },
+  {
+    "slug": "take-profit",
+    "title": "分三次止盈",
+    "file": "take-profit.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 30.07,
+    "sha256": "03176d63fac269c95101c510fa609e3bb5e5794a700a54d8b416809bef543229",
+    "bytes": 6574343
+  },
+  {
+    "slug": "mojo-launch",
+    "title": "MOJO 发布片",
+    "file": "mojo-launch.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 55.19,
+    "sha256": "a4c83b79b74125f7e4f568da47f535a4da11dd063ebcb1c9ef0e87b361d4194c",
+    "bytes": 6148846
+  },
+  {
+    "slug": "light-ending",
+    "title": "浅色品牌片尾",
+    "file": "light-ending.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 3.5,
+    "sha256": "9ade1271ce597d695c1b79dac0bcc2dcd2eabb060aa9e1f638a81db026a3d17a",
+    "bytes": 292967
+  },
+  {
+    "slug": "forest",
+    "title": "Forest 短片",
+    "file": "forest.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 15.19,
+    "sha256": "6a3dad5dc4da0f2bbca677cd413866be371aea418cb9520583500c4db1fef3f0",
+    "bytes": 16944831
+  },
+  {
+    "slug": "flip",
+    "title": "MOJO Flip",
+    "file": "flip.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 11.35,
+    "sha256": "8784a9dbccf0bdef85847b9bea5542430d89c981636dc304d663b64c8463885d",
+    "bytes": 6122326
+  },
+  {
+    "slug": "binance-api",
+    "title": "连接 Binance API",
+    "file": "binance-api.mp4",
+    "width": 1924,
+    "height": 1080,
+    "duration": 49.57,
+    "sha256": "bd06f7583165095855bd8141febfdfb7abfd6c527ef66d51dd16ddc1fa8201dc",
+    "bytes": 6375219
+  },
+  {
+    "slug": "bitget-api",
+    "title": "连接 Bitget API",
+    "file": "bitget-api.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 91.98,
+    "sha256": "d16ecc9daefd1f8e66030c26eca19e903ba59b18fdba61d9784baed393aad72c",
+    "bytes": 18656604
+  },
+  {
+    "slug": "stablecoin",
+    "title": "稳定币支付",
+    "file": "stablecoin.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 25.0,
+    "sha256": "fcc16c6c2c6d5c490738e9a8ee51dc72dd894f6e1239c30cb5160bce1877bad9",
+    "bytes": 32647509
+  },
+  {
+    "slug": "entropy",
+    "title": "Entropy 执行演示",
+    "file": "entropy.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 24.04,
+    "sha256": "5618e9523c4a51e741eaaa1907ad0e80cb7258f3b38987f2d10a155f00c17c8c",
+    "bytes": 3333185
+  },
+  {
+    "slug": "niulai-landscape",
+    "title": "NIULAI 市值走势 · 横版",
+    "file": "niulai-landscape.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 15.06,
+    "sha256": "68ad6b7de30902f5c5e8cb47ac9d131efafa66cf5f2632214ccb3b9cbc90ee22",
+    "bytes": 3122632
+  },
+  {
+    "slug": "niulai-portrait",
+    "title": "NIULAI 市值走势 · 竖版",
+    "file": "niulai-portrait.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 15.06,
+    "sha256": "a2b2179383123fbb9b990c9dfcf5ef5defde002cd342ef56d0d83d483f6ac252",
+    "bytes": 2660190
+  },
+  {
+    "slug": "useless",
+    "title": "USELESS 行情演示",
+    "file": "useless.mp4",
+    "width": 2724,
+    "height": 2160,
+    "duration": 12.5,
+    "sha256": "ba0941829db79044629829e27e3ab59350d546d7a3bd9f308b46dbff914a5b31",
+    "bytes": 3629154
+  },
+  {
+    "slug": "partner-io",
+    "title": "MOJO × iO",
+    "file": "partner-io.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 7.68,
+    "sha256": "deeee7c9e74970b39e209dd5bf4ccdd0f4e7a7bc1da80bd4df70b387b8589311",
+    "bytes": 9125036
+  },
+  {
+    "slug": "demo",
+    "title": "MOJO 产品演示",
+    "file": "demo.mp4",
+    "width": 1828,
+    "height": 1080,
+    "duration": 161.12,
+    "sha256": "28de6bb34dc2139931ef851411cdccc80c3fef55402f48d26a24aa0b91ae4c70",
+    "bytes": 104220655
+  },
+  {
+    "slug": "launch-60",
+    "title": "MOJO 产品介绍 · 英文",
+    "file": "launch-60.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 60.01,
+    "sha256": "f7106446c27e321dab09b97474ec51843e99d949249b32f3b0e096ae0365f5a4",
+    "bytes": 16403344
+  },
+  {
+    "slug": "pixie-1-zh",
+    "title": "Pixie × MOJO · 交易思路 · ZH",
+    "file": "pixie-1-zh.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 121.5,
+    "sha256": "6973eecb6f91c16c9162fbe450f40951c3b9d01fcbc9dc95d7872881d4c375d8",
+    "bytes": 17635494
+  },
+  {
+    "slug": "pixie-1-en",
+    "title": "Pixie × MOJO · 交易思路 · EN",
+    "file": "pixie-1-en.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 121.5,
+    "sha256": "45eb69c833e899efe3591ccb097ec49b7351840ae89962d794a8b92b9c729c94",
+    "bytes": 17742149
+  },
+  {
+    "slug": "pixie-1-ko",
+    "title": "Pixie × MOJO · 交易思路 · KO",
+    "file": "pixie-1-ko.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 121.5,
+    "sha256": "8fcdc59bfa229e1e61a8c693ef748196b2609baf9b7146e56f56e13b566ff238",
+    "bytes": 17234891
+  },
+  {
+    "slug": "pixie-2-zh",
+    "title": "Pixie × MOJO · 交易所接入 · ZH",
+    "file": "pixie-2-zh.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 114.25,
+    "sha256": "599251322a64b708f7ebac437d622116a1e66609cea874e158342976a1c9adbf",
+    "bytes": 18315715
+  },
+  {
+    "slug": "pixie-2-en",
+    "title": "Pixie × MOJO · 交易所接入 · EN",
+    "file": "pixie-2-en.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 114.25,
+    "sha256": "eeaa05fd4d072bbbf08511dee605432d7a013be2227326376cdba1ae8e246dab",
+    "bytes": 18714163
+  },
+  {
+    "slug": "pixie-2-ko",
+    "title": "Pixie × MOJO · 交易所接入 · KO",
+    "file": "pixie-2-ko.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 114.25,
+    "sha256": "4839302bd0bc36ceadc338363dcc901b346828defbcdcd5209c9d64ab81deaed",
+    "bytes": 17077367
+  },
+  {
+    "slug": "pixie-3-zh",
+    "title": "Pixie × MOJO · 隔夜监控 · ZH",
+    "file": "pixie-3-zh.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 123.42,
+    "sha256": "492d08ce3445f952ca6fbd70adddffc37655cc7a6c2e387ffb883d0bd2bce644",
+    "bytes": 24372160
+  },
+  {
+    "slug": "pixie-3-en",
+    "title": "Pixie × MOJO · 隔夜监控 · EN",
+    "file": "pixie-3-en.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 123.42,
+    "sha256": "a34553f73ef56e793d5bcd2b64973dcf187c08a77d19c481397d4a8e1df0bab5",
+    "bytes": 24585683
+  },
+  {
+    "slug": "pixie-3-ko",
+    "title": "Pixie × MOJO · 隔夜监控 · KO",
+    "file": "pixie-3-ko.mp4",
+    "width": 1080,
+    "height": 1350,
+    "duration": 123.42,
+    "sha256": "c64a0622ccf0d5ee543a5812cd64de8e1a20c745ba2c998c38878dcff10e45a0",
+    "bytes": 23079318
+  },
+  {
+    "slug": "linkedin-01",
+    "title": "连接 Binance · LinkedIn 版",
+    "file": "linkedin-01.mp4",
+    "width": 1282,
+    "height": 720,
+    "duration": 49.6,
+    "sha256": "e60f18eb36eb7c25173b34308b5a969ed892a7587a4654760807664da0388b93",
+    "bytes": 1931883
+  },
+  {
+    "slug": "linkedin-02",
+    "title": "从钱包提醒查看链上活动 · LinkedIn 版",
+    "file": "linkedin-02.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 26.0,
+    "sha256": "5c4b9796df6266bb692fa5a4d8e698a4d47ad5f8b3da74f22cac920e5243d540",
+    "bytes": 2721040
+  },
+  {
+    "slug": "linkedin-03",
+    "title": "查看交易拥挤度 · LinkedIn 版",
+    "file": "linkedin-03.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 23.0,
+    "sha256": "6868007c9b8a156a156d7509bba4b6d41f038f364945558e650e565e38fababa",
+    "bytes": 2036555
+  },
+  {
+    "slug": "linkedin-04",
+    "title": "从新闻查看市场背景 · LinkedIn 版",
+    "file": "linkedin-04.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 14.5,
+    "sha256": "e1a9abc9d9c3ac6e5469b85e25d51df6448571d8996224afd131ff52ecc567f5",
+    "bytes": 1177465
+  },
+  {
+    "slug": "linkedin-06",
+    "title": "从问题到执行计划 · LinkedIn 版",
+    "file": "linkedin-06.mp4",
+    "width": 1828,
+    "height": 1080,
+    "duration": 59.0,
+    "sha256": "0a6fdac046cd2a157623bdc4dac8fe0765891d907ebc0488820812cc59729366",
+    "bytes": 12452000
+  },
+  {
+    "slug": "partner-lifi",
+    "title": "LI.FI × MOJO",
+    "file": "partner-lifi.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 7.68,
+    "sha256": "3d0d9d050fabcd94bb6e8b8b263c4517dac6a7d5c07b52c3d28c0da3bcd59f1f",
+    "bytes": 9236587
+  },
+  {
+    "slug": "partner-hyperliquid",
+    "title": "MOJO × Hyperliquid",
+    "file": "partner-hyperliquid.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 7.68,
+    "sha256": "52346a6718a4b99d4ed8376ca3658c1c4d28954b882c94e2da6fd6fd3eaeb35a",
+    "bytes": 9528270
+  },
+  {
+    "slug": "partner-coinmarketcap",
+    "title": "MOJO × CoinMarketCap",
+    "file": "partner-coinmarketcap.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 7.68,
+    "sha256": "f959b4631ca09dc40f401a0e7490f3d6bf360081be82ae8abb11d5487f37bc1d",
+    "bytes": 9516313
+  },
+  {
+    "slug": "partner-birdeye",
+    "title": "MOJO × Birdeye",
+    "file": "partner-birdeye.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 7.68,
+    "sha256": "d5a48b81934c91e36727006aa8d904b6de00ababb94046e7a24176a8a876c78f",
+    "bytes": 9281635
+  }
+]

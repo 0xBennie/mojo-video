@@ -1,0 +1,22 @@
+{
+  "name": "mojo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MOJO programmatic video \u2014 token market cap run",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.460",
+    "@remotion/motion-blur": "4.0.460",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.460"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

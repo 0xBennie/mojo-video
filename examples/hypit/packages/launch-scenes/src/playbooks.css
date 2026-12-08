@@ -1,0 +1,37 @@
+/* Scene 03 · Playbooks: the real cards, riffled like the pages of a book */
+.room{position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 58%,#191919 0%,#111111 60%,#0c0c0c 100%)}
+.pb-head{position:absolute;left:570px;width:780px;top:250px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.tabs{display:flex;gap:40px;font-size:23px;color:#8a8a8a}
+.tabs .on{color:#fff;position:relative}
+.tabs .on::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:3px;background:#fff}
+.cats{position:relative;display:flex;border:1px solid #262626;border-radius:4px}
+.cats span{position:relative;z-index:1;width:130px;height:62px;display:flex;align-items:center;justify-content:center;font-size:21px;color:#8a8a8a;border-right:1px solid #262626}
+.cats span:last-of-type{border-right:none}
+.cats span.on{color:#121211;font-weight:500}
+.cats .hl{position:absolute;z-index:0;left:0;top:0;width:130px;height:62px;background:#f2f2f2}
+
+.book{position:absolute;left:0;top:0;width:1920px;height:1080px;perspective:2600px;perspective-origin:50% 40%}
+.deck{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-style:preserve-3d}
+.page{position:absolute;left:960px;top:430px;width:780px;height:270px;transform-origin:0 50%;transform-style:preserve-3d}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:6px;overflow:hidden}
+.front{background:#141414;border:1px solid #2a2a2a;box-sizing:border-box;display:flex}
+.back{transform:rotateY(180deg);background:linear-gradient(135deg,#191919,#121212);border:1px solid #262626;box-sizing:border-box}
+.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+
+.cl{position:relative;width:446px;padding:30px 32px 26px;box-sizing:border-box;border-right:1px solid #232323}
+.ct{font-family:var(--ft);font-size:52px;line-height:1.02;color:#f4f4f4;letter-spacing:.3px}
+.cd{position:absolute;left:32px;right:26px;bottom:24px;font-size:20px;line-height:1.5;color:#8e8e8e}
+.cd em{font-style:normal;font-family:var(--fm);font-size:18px;color:#C6F33C}
+.cr{position:relative;flex:1;padding:24px 26px;box-sizing:border-box}
+.eb{font-family:var(--fm);font-size:16px;letter-spacing:3px;color:#7a7a7a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars{margin-top:34px;display:flex;flex-direction:column;gap:20px}
+.bar{display:flex;align-items:center;gap:16px;font-family:var(--fm);font-size:16px;color:#d8d8d8}
+.bar b{font-weight:400;width:96px;flex:none;white-space:nowrap}
+.bar u{position:relative;display:block;flex:1;height:3px;background:#2a2a2a;border-radius:2px}
+.bar u i{position:absolute;left:0;top:0;bottom:0;background:#8f8f8f;border-radius:2px}
+.bar:first-child u i{background:#f2f2f2}
+.viz{position:absolute;left:26px;right:26px;bottom:26px;top:64px}
+.viz svg{width:100%;height:100%;overflow:visible}
+.tw{margin-top:62px;font-family:var(--fm);font-size:16px;color:#cfcfcf;border-left:2px solid #555;padding-left:14px}
+.bwm{position:absolute;left:50%;top:50%;width:150px;height:62px;transform:translate(-50%,-50%)}
+.bwm path{fill:#262626}

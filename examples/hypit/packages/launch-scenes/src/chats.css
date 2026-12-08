@@ -1,0 +1,22 @@
+/* Scene · chats: switching between real conversations, each running on its own */
+.recent{position:relative}
+.sel{position:absolute;left:0;right:0;top:0;height:48px;border-radius:12px;background:#1f1f1f}
+.recent .item{position:relative}
+.chat{position:absolute;left:330px;top:72px;right:0;bottom:0}
+.chat-head{font-size:23px}
+.views{position:absolute;left:0;right:0;top:120px;bottom:0;overflow:hidden}
+.v{position:absolute;left:250px;width:1000px;top:40px;opacity:0}
+.v .bub{margin-left:auto;width:fit-content;max-width:740px;background:#232323;border-radius:24px;padding:18px 26px;font-size:20px;line-height:1.55;color:#f0f0f0}
+.v .ans{margin-top:30px;font-size:20px;line-height:1.75;color:#e8e8e8}
+.v .ans p{margin:0 0 16px}
+.v .ans b{font-weight:600;color:#fff}
+.v ul{margin:0 0 16px;padding-left:26px}.v li{margin-bottom:6px}
+.v .th{font-size:18px;color:#8a8a8a;margin:26px 0 12px}
+.v code{font-family:var(--fm);font-size:17px;background:#1e1e1e;padding:2px 6px;border-radius:5px}
+.v a{color:#C6F33C;text-decoration:underline}
+.v .ccard{margin-top:12px;width:560px;border-radius:26px;background:#151515;border:1px solid #2a2a2a;padding:24px 28px;box-sizing:border-box}
+.v .chd{display:flex;align-items:center;gap:14px;font-family:var(--fd);font-weight:600;font-size:21px;color:#fff}
+.v .chd .lg{width:42px;height:42px;border-radius:50%;background:#2ec4c4;flex:none}
+.v .chd em{margin-left:auto;font-style:normal}
+.v svg{display:block;width:500px;height:90px;margin-top:16px}
+.v .cchip{display:inline-block;margin-top:14px;background:#232323;color:#a8a8a8;font-size:15px;padding:6px 12px;border-radius:9px}

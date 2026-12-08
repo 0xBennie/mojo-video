@@ -1,0 +1,22 @@
+{
+  "name": "launch-film-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Launch film starter — fill in brand.ts and film/, read SKILL.md first",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Film out/film.mp4",
+    "lint": "tsc --noEmit",
+    "check:film": "python3 ../scripts/check_film.py out/film.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.460",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.460"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

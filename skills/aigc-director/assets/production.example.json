@@ -1,0 +1,32 @@
+{
+  "project": {
+    "story": "填写：谁为了什么做什么，最后发生什么可见变化",
+    "audience_response": "填写：观众看完的感受",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 30,
+    "hook": "填写：开头动作与悬念",
+    "payoff": "填写：在哪一镜回收开头"
+  },
+  "assets": [
+    {"id": "C01-v1", "type": "character", "file": "", "depends_on": [], "status": "planned", "review": {"appearance": false, "consistency": false}},
+    {"id": "W01-v1", "type": "wardrobe", "file": "", "depends_on": ["C01-v1"], "status": "planned", "review": {"appearance": false, "consistency": false}},
+    {"id": "E01-v1", "type": "environment", "file": "", "depends_on": [], "status": "planned", "review": {"appearance": false, "consistency": false}},
+    {"id": "P01-v1", "type": "prop", "file": "", "depends_on": [], "status": "planned", "review": {"appearance": false, "consistency": false}}
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "",
+      "references": ["C01-v1", "W01-v1", "E01-v1", "P01-v1"],
+      "start_state": "",
+      "action": "",
+      "end_state": "",
+      "join": "",
+      "frame": "",
+      "prompt": "",
+      "preflight": {"frame": false, "references": false, "continuity": false, "action": false, "audio": false},
+      "selected_video": "",
+      "result_review": {"visual": false, "continuity": false, "audio": false}
+    }
+  ]
+}

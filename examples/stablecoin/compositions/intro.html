@@ -1,0 +1,35 @@
+<template><style>@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf')}
+*{box-sizing:border-box;margin:0}
+#root{position:absolute;inset:0;background:#08080a;color:#f4f4f5;overflow:hidden;font-family:'SF Pro Display','SF Pro Text','Helvetica Neue',Arial,sans-serif}
+.rings{position:absolute;inset:0;overflow:hidden}
+.ring{position:absolute;left:50%;border-radius:50%;transform:translateX(-50%)}
+.ring.r1{width:2300px;height:1700px;top:330px;background:rgba(205,245,70,.022)}
+.ring.r2{width:1720px;height:1300px;top:470px;background:rgba(205,245,70,.026)}
+.ring.r3{width:1180px;height:940px;top:600px;background:rgba(205,245,70,.03)}
+.ring.r4{width:720px;height:620px;top:720px;background:rgba(205,245,70,.036)}
+.cam{position:absolute;inset:0;perspective:3200px}
+.phone{position:absolute;left:50%;top:50%;width:1400px;height:2764px;margin-left:-700px;margin-top:-1382px;border-radius:224px;background:linear-gradient(140deg,#5b5b62 0%,#26262b 9%,#121215 30%,#0d0d10 55%,#1f1f24 84%,#4c4c53 100%);box-shadow:0 0 0 2px #050506,inset 0 0 0 3px rgba(255,255,255,.26),inset 0 0 0 7px #1a1a1e,inset 0 0 0 13px #070708,0 140px 240px rgba(0,0,0,.72),0 40px 70px rgba(0,0,0,.55)}.phone::before{content:'';position:absolute;left:-12px;top:560px;width:14px;height:190px;border-radius:7px 0 0 7px;background:linear-gradient(90deg,#3d3d43,#6a6a72 60%,#2a2a2f);box-shadow:0 260px 0 0 #4a4a50}.phone::after{content:'';position:absolute;right:-12px;top:700px;width:14px;height:320px;border-radius:0 7px 7px 0;background:linear-gradient(270deg,#3d3d43,#6a6a72 60%,#2a2a2f)}.screen::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:20;background:linear-gradient(116deg,rgba(255,255,255,0) 34%,rgba(255,255,255,.07) 43%,rgba(255,255,255,.02) 50%,rgba(255,255,255,0) 58%),radial-gradient(120% 60% at 50% -10%,rgba(255,255,255,.05),rgba(255,255,255,0) 60%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.05)}
+.screen{position:absolute;left:40px;top:40px;width:1320px;height:2684px;border-radius:186px;overflow:hidden;background:#131313}
+.screen video,.screen img{position:absolute;left:0;top:0;width:1320px;height:2684px;display:block}
+.display{font-family:'Big Shoulders Display',sans-serif;font-weight:800;line-height:.92;letter-spacing:-.01em;text-transform:uppercase}
+.lime{color:#CDF546}
+
+#intro-copy{position:absolute;left:0;right:0;top:236px;text-align:center}
+#intro-kicker .ch{opacity:0}#intro-kicker #intro-ch0{opacity:1}
+#intro-kicker{font-family:'Big Shoulders Display',sans-serif;font-size:300px;font-weight:800;line-height:1;color:#f4f4f5;height:72px;white-space:nowrap}
+#intro-title{font-size:204px;margin-top:30px}
+#intro-title span{display:block}
+</style><div data-hf-id="hf-m3fp" id="root" data-composition-id="intro" data-duration="2.4" data-width="1920" data-height="1080"><div data-hf-id="hf-byld" class="rings" id="intro-rings"><div data-hf-id="hf-cnd9" class="ring r1"></div><div data-hf-id="hf-glha" class="ring r2"></div><div data-hf-id="hf-mr73" class="ring r3"></div><div data-hf-id="hf-qpb4" class="ring r4"></div></div><div data-hf-id="hf-v7k5" id="intro-copy"><div data-hf-id="hf-tokh" id="intro-kicker"><span data-hf-id="hf-ahh3" class="ch" id="intro-ch0">I</span><span data-hf-id="hf-mtnd" class="ch" id="intro-ch1">n</span><span data-hf-id="hf-6ge6" class="ch" id="intro-ch2">t</span><span data-hf-id="hf-t813" class="ch" id="intro-ch3">r</span><span data-hf-id="hf-xx0d" class="ch" id="intro-ch4">o</span><span data-hf-id="hf-jsjb" class="ch" id="intro-ch5">d</span><span data-hf-id="hf-5et9" class="ch" id="intro-ch6">u</span><span data-hf-id="hf-bdmg" class="ch" id="intro-ch7">c</span><span data-hf-id="hf-qexb" class="ch" id="intro-ch8">i</span><span data-hf-id="hf-ueb5" class="ch" id="intro-ch9">n</span><span data-hf-id="hf-irqw" class="ch" id="intro-ch10">g</span></div><div data-hf-id="hf-2x6r" id="intro-title" class="display"><span data-hf-id="hf-zcpr" id="intro-w1">Stablecoin</span> <span data-hf-id="hf-sis2" id="intro-w2" class="lime">subscriptions</span></div></div>
+<div data-hf-id="hf-12x1" class="cam"><div data-hf-id="hf-eniv" class="phone" id="intro-phone"><div data-hf-id="hf-cdmk" class="screen"><img data-hf-id="hf-leq5" src="assets/footage/ask-first.jpg" alt=""></div></div></div></div><script>(()=>{const tl=gsap.timeline({paused:true});
+
+// One centered typed line, then a separate feature reveal. Keep the 2.4 s phone handoff.
+gsap.set('#intro-kicker',{y:154});
+document.querySelectorAll('#intro-kicker .ch').forEach((c,i)=>{if(i)tl.set(c,{opacity:1},i*0.06);});
+tl.to('#intro-kicker',{opacity:0,y:140,duration:.14,ease:'power2.in'},.8);
+tl.fromTo('#intro-w1',{opacity:0,y:46,scale:1.05,filter:'blur(14px)'},{opacity:1,y:0,scale:1,filter:'blur(0px)',duration:.4,ease:'expo.out'},.98);
+tl.fromTo('#intro-w2',{opacity:0,y:46,scale:1.05,filter:'blur(14px)'},{opacity:1,y:0,scale:1,filter:'blur(0px)',duration:.4,ease:'expo.out'},1.08);
+tl.to('#intro-copy',{y:-560,opacity:0,filter:'blur(10px)',duration:.5,ease:'power3.in'},1.88);
+gsap.set('#intro-phone',{scale:.56,y:1500});
+tl.to('#intro-phone',{y:780,duration:.55,ease:'power2.in'},1.85);
+
+window.__timelines=window.__timelines||{};window.__timelines['intro']=tl;})();</script></template>

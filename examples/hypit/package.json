@@ -1,0 +1,10 @@
+{
+  "name": "mojo-hypit-film",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@example/chat-scene": "file:packages/chat-scene",
+    "@mojo/launch-scenes": "file:packages/launch-scenes"
+  }
+}

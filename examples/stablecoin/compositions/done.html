@@ -1,0 +1,39 @@
+<template><style>@font-face{font-family:'Big Shoulders Display';src:url('assets/fonts/BigShouldersDisplay.ttf')}
+*{box-sizing:border-box;margin:0}
+#root{position:absolute;inset:0;background:#08080a;color:#f4f4f5;overflow:hidden;font-family:'SF Pro Display','SF Pro Text','Helvetica Neue',Arial,sans-serif}
+.rings{position:absolute;inset:0;overflow:hidden}
+.ring{position:absolute;left:50%;border-radius:50%;transform:translateX(-50%)}
+.ring.r1{width:2300px;height:1700px;top:330px;background:rgba(205,245,70,.022)}
+.ring.r2{width:1720px;height:1300px;top:470px;background:rgba(205,245,70,.026)}
+.ring.r3{width:1180px;height:940px;top:600px;background:rgba(205,245,70,.03)}
+.ring.r4{width:720px;height:620px;top:720px;background:rgba(205,245,70,.036)}
+.cam{position:absolute;inset:0;perspective:3200px}
+.phone{position:absolute;left:50%;top:50%;width:1400px;height:2764px;margin-left:-700px;margin-top:-1382px;border-radius:224px;background:linear-gradient(140deg,#5b5b62 0%,#26262b 9%,#121215 30%,#0d0d10 55%,#1f1f24 84%,#4c4c53 100%);box-shadow:0 0 0 2px #050506,inset 0 0 0 3px rgba(255,255,255,.26),inset 0 0 0 7px #1a1a1e,inset 0 0 0 13px #070708,0 140px 240px rgba(0,0,0,.72),0 40px 70px rgba(0,0,0,.55)}.phone::before{content:'';position:absolute;left:-12px;top:560px;width:14px;height:190px;border-radius:7px 0 0 7px;background:linear-gradient(90deg,#3d3d43,#6a6a72 60%,#2a2a2f);box-shadow:0 260px 0 0 #4a4a50}.phone::after{content:'';position:absolute;right:-12px;top:700px;width:14px;height:320px;border-radius:0 7px 7px 0;background:linear-gradient(270deg,#3d3d43,#6a6a72 60%,#2a2a2f)}.screen::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:20;background:linear-gradient(116deg,rgba(255,255,255,0) 34%,rgba(255,255,255,.07) 43%,rgba(255,255,255,.02) 50%,rgba(255,255,255,0) 58%),radial-gradient(120% 60% at 50% -10%,rgba(255,255,255,.05),rgba(255,255,255,0) 60%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.05)}
+.screen{position:absolute;left:40px;top:40px;width:1320px;height:2684px;border-radius:186px;overflow:hidden;background:#131313}
+.screen video,.screen img{position:absolute;left:0;top:0;width:1320px;height:2684px;display:block}
+.display{font-family:'Big Shoulders Display',sans-serif;font-weight:800;line-height:.92;letter-spacing:-.01em;text-transform:uppercase}
+.lime{color:#CDF546}
+#done-main-crop{position:absolute;left:0;top:0;width:1320px;height:1180px;overflow:hidden}
+#done-record-crop{position:absolute;left:0;top:1180px;width:1320px;height:1504px;overflow:hidden}
+#done-record-pending,#done-record-confirmed{position:absolute;left:0;top:0;width:1320px;height:1504px}
+#done-record-confirmed{opacity:0;clip-path:inset(350px 600px 1094px 190px)}
+.screen{background:#121212}
+#done-usdt{position:absolute;left:72px;top:1477px;width:96px;height:96px;display:block}</style><div data-hf-id="hf-51z8" id="root" data-composition-id="done" data-duration="2.7" data-width="1920" data-height="1080"><div data-hf-id="hf-f09t" class="rings" id="done-rings"><div data-hf-id="hf-cnd9" class="ring r1"></div><div data-hf-id="hf-glha" class="ring r2"></div><div data-hf-id="hf-mr73" class="ring r3"></div><div data-hf-id="hf-qpb4" class="ring r4"></div></div><div data-hf-id="hf-mzmp" class="cam" id="done-cam"><div data-hf-id="hf-yri1" class="phone" id="done-phone"><div data-hf-id="hf-cdmk" class="screen"><div data-hf-id="hf-jfoc" id="done-main-crop"><video data-hf-id="hf-mhiu" id="done-video" class="clip" src="assets/footage/done.mp4" data-start="0" data-duration="2.7" muted playsinline></video></div><div data-hf-id="hf-nrqg" id="done-record-crop"><img data-hf-id="hf-edio" id="done-record-pending" src="assets/footage/payment-record-pending.png" alt="Payment records: USDT on bnb_chain, 99"><img data-hf-id="hf-qj6q" id="done-record-confirmed" src="assets/footage/payment-record-confirmed.png" alt="Confirmed"></div><img data-hf-id="hf-r5ej" id="done-usdt" src="assets/brand/usdt-icon.svg" alt="USDT"></div></div></div></div><script>(()=>{const tl=gsap.timeline({paused:true});
+
+gsap.set('#done-phone',{scale:.40,y:1500,x:0});
+tl.fromTo('#done-cam',{filter:'blur(14px)'},{filter:'blur(0px)',duration:.45,ease:'power2.out'},0);
+tl.to('#done-phone',{y:93,duration:.6,ease:'expo.out'},0);
+tl.to('#done-phone',{scale:.64,y:280,duration:.8,ease:'power3.inOut'},.6);
+tl.to('#done-rings',{opacity:0,duration:.5,ease:'power2.in'},.6);
+// Fixed source still for the whole record; only the status pixels change.
+// No second video decoder or compensating position step remains in this region.
+tl.set('#done-record-confirmed',{opacity:1},58/30);
+tl.set('#done-main-crop',{clipPath:'inset(0px 0px 80px 0px)'},58/30);
+
+
+
+
+// accelerate into the activation banner; hard cut on the slope into the lifted-out proof
+tl.to('#done-phone',{scale:1.0,y:1126,duration:.45,ease:'power2.in'},2.25);
+tl.to('#done-cam',{filter:'blur(7px)',duration:.3,ease:'power3.in'},2.4);
+window.__timelines=window.__timelines||{};window.__timelines['done']=tl;})();</script></template>
